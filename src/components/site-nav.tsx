@@ -65,7 +65,11 @@ export default function SiteNav() {
     return pathname.startsWith(item.href);
   };
 
-  const renderItem = (item: NavItem, baseClass: string, onClick?: () => void) => {
+  const renderItem = (
+    item: NavItem,
+    baseClass: string,
+    onClick?: () => void
+  ) => {
     const className = `${baseClass} ${
       isActive(item)
         ? "bg-forest-700 text-white"
