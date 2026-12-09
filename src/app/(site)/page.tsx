@@ -13,6 +13,8 @@ import {
   Image as ImageIcon,
   MessageCircle,
   ArrowRight,
+  ShieldCheck,
+  ExternalLink,
 } from "lucide-react";
 
 function YoutubeIcon({ className }: { className?: string }) {
@@ -46,6 +48,9 @@ function InstagramIcon({ className }: { className?: string }) {
     </svg>
   );
 }
+
+const cadastroUrl =
+  "https://muse.ai/s/cadastro-da-brigada-publico-cxf6xoxkxvxenxvfg/4IDU89W3BuRovJF-m16SbqmpjEPgi3ByEHLErFCAn60";
 
 const whatsappUrl = BRIGADE_CONFIG.whatsappText.startsWith("http")
   ? BRIGADE_CONFIG.whatsappText
@@ -142,6 +147,47 @@ export default function Home() {
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-5 sm:px-6 sm:pb-20 mt-5">
+        <a
+          href={cadastroUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Abrir o cadastro de brigadistas e certificados (abre em nova aba)"
+          className="group relative flex flex-col gap-6 overflow-hidden rounded-2xl bg-gradient-to-br from-forest-800 to-forest-900 p-8 text-white shadow-lg ring-1 ring-black/10 transition-transform hover:-translate-y-0.5 sm:flex-row sm:items-center sm:justify-between sm:p-10"
+        >
+          <ShieldCheck
+            className="pointer-events-none absolute -right-6 -top-6 h-48 w-48 text-white/5"
+            aria-hidden="true"
+          />
+
+          <div className="relative flex items-start gap-4 sm:items-center">
+            <span
+              className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/20"
+              aria-hidden="true"
+            >
+              <ShieldCheck className="h-7 w-7" />
+            </span>
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wide text-forest-200">
+                Protegendo o hoje para garantir o amanhã
+              </p>
+              <h2 className="mt-1 text-2xl font-bold sm:text-3xl">
+                Cadastro e Certificados
+              </h2>
+              <p className="mt-2 max-w-xl text-forest-100">
+                Consulte a lista de brigadistas cadastrados, com matrícula,
+                graduação e o certificado do curso.
+              </p>
+            </div>
+          </div>
+
+          <span className="relative inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-forest-900 transition-colors group-hover:bg-forest-50">
+            Consultar cadastro
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
+          </span>
+        </a>
       </section>
 
       <section className="bg-forest-50">
