@@ -14,7 +14,6 @@ import {
   MessageCircle,
   ArrowRight,
   ShieldCheck,
-  ExternalLink,
 } from "lucide-react";
 
 function YoutubeIcon({ className }: { className?: string }) {
@@ -48,9 +47,6 @@ function InstagramIcon({ className }: { className?: string }) {
     </svg>
   );
 }
-
-const cadastroUrl =
-  "https://muse.ai/s/cadastro-da-brigada-publico-cxf6xoxkxvxenxvfg/4IDU89W3BuRovJF-m16SbqmpjEPgi3ByEHLErFCAn60";
 
 const whatsappUrl = BRIGADE_CONFIG.whatsappText.startsWith("http")
   ? BRIGADE_CONFIG.whatsappText
@@ -150,11 +146,9 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-5 sm:px-6 sm:pb-20 mt-5">
-        <a
-          href={cadastroUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Abrir o cadastro de brigadistas e certificados (abre em nova aba)"
+        <Link
+          href={urls.cadastro()}
+          aria-label="Consultar o cadastro de brigadistas e certificados"
           className="group relative flex flex-col gap-6 overflow-hidden rounded-2xl bg-gradient-to-br from-forest-800 to-forest-900 p-8 text-white shadow-lg ring-1 ring-black/10 transition-transform hover:-translate-y-0.5 sm:flex-row sm:items-center sm:justify-between sm:p-10"
         >
           <ShieldCheck
@@ -185,9 +179,9 @@ export default function Home() {
 
           <span className="relative inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-forest-900 transition-colors group-hover:bg-forest-50">
             Consultar cadastro
-            <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </span>
-        </a>
+        </Link>
       </section>
 
       <section className="bg-forest-50">

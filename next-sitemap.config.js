@@ -17,6 +17,7 @@ module.exports = {
       "/": 1.0,
       "/quem-somos": 0.8,
       "/atuacao": 0.8,
+      "/cadastro-e-certificados": 0.8,
       "/nossos-trabalhos": 0.9,
     };
     const changefreqMap = {

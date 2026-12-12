@@ -7,7 +7,7 @@ import { createPortal } from "react-dom";
 import { urls } from "@/lib/urls";
 import { BRIGADE_CONFIG } from "@/config/brigade";
 
-type NavItem = { label: string; href: string; external?: boolean };
+type NavItem = { label: string; href: string };
 
 const navItems: NavItem[] = [
   { label: "Início", href: urls.home() },
@@ -15,35 +15,12 @@ const navItems: NavItem[] = [
   { label: "Nossa atuação", href: urls.atuacao() },
   { label: "Nossos trabalhos", href: urls.gallery() },
   { label: "Perguntas frequentes", href: urls.faq() },
-  {
-    label: "Cadastro e Certificados",
-    href: "https://muse.ai/s/cadastro-da-brigada-publico-cxf6xoxkxvxenxvfg/4IDU89W3BuRovJF-m16SbqmpjEPgi3ByEHLErFCAn60",
-    external: true,
-  },
+  { label: "Cadastro e Certificados", href: urls.cadastro() },
 ];
 
 const whatsappUrl = BRIGADE_CONFIG.whatsappText.startsWith("http")
   ? BRIGADE_CONFIG.whatsappText
   : `https://api.whatsapp.com/send/?phone=5521966956140&text=${encodeURIComponent(BRIGADE_CONFIG.whatsappText)}&type=phone_number&app_absent=0`;
-
-function ExternalIcon() {
-  return (
-    <svg
-      className="h-3.5 w-3.5 shrink-0"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      viewBox="0 0 24 24"
-      aria-hidden="true"
-    >
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M13.5 6H18v4.5M18 6l-7.5 7.5M10 6H7a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-3"
-      />
-    </svg>
-  );
-}
 
 export default function SiteNav() {
   const [open, setOpen] = useState(false);
@@ -59,7 +36,6 @@ export default function SiteNav() {
   }, [open]);
 
   const isActive = (item: NavItem) => {
-    if (item.external) return false;
     if (item.href === urls.home())
       return pathname === urls.home() || pathname === "/";
     return pathname.startsWith(item.href);
@@ -75,22 +51,6 @@ export default function SiteNav() {
         ? "bg-forest-700 text-white"
         : "text-forest-800 hover:bg-forest-100 hover:text-forest-900"
     }`;
-
-    if (item.external) {
-      return (
-        <a
-          href={item.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={onClick}
-          className={`${className} inline-flex items-center gap-1.5`}
-        >
-          {item.label}
-          <ExternalIcon />
-          <span className="sr-only"> (abre em nova aba)</span>
-        </a>
-      );
-    }
 
     return (
       <Link href={item.href} onClick={onClick} className={className}>

@@ -32,6 +32,7 @@ export const urls = {
   quemSomos: () => url("/quem-somos"),
   atuacao: () => url("/atuacao"),
   gallery: () => url("/nossos-trabalhos"),
+  cadastro: () => url("/cadastro-e-certificados"),
   faq: () => url("/faq"),
   jogos: () => url("/jogos"),
   jogosQuiz: () => url("/jogos/quiz"),
@@ -45,6 +46,7 @@ export const urls = {
 
 export const urlsFull = {
   home: () => fullUrl("/"),
+  cadastro: () => fullUrl("/cadastro-e-certificados"),
   jogos: () => fullUrl("/jogos"),
   jogosQuiz: () => fullUrl("/jogos/quiz"),
   jogosMemoria: () => fullUrl("/jogos/memoria"),

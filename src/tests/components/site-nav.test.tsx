@@ -10,6 +10,9 @@ describe("SiteNav", () => {
     expect(screen.getByText("Nossa atuação")).toBeInTheDocument();
     expect(screen.getByText("Nossos trabalhos")).toBeInTheDocument();
     expect(screen.getByText("Perguntas frequentes")).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Cadastro e Certificados" })
+    ).toHaveAttribute("href", "/cadastro-e-certificados");
   });
 
   it("renderiza o botão de abrir menu mobile", () => {
