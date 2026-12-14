@@ -1,11 +1,14 @@
 export type Graduacao =
   | "Superintendente de Brigada"
   | "Superintendente"
+  | "Chefe de Esquadrão"
   | "Inspetor ambiental"
   | "Inspetor"
+  | "Inspetor N1"
   | "Brigadista N1"
   | "Brigadista"
   | "Monitor ambiental"
+  | "Inspetora Administrativa — Secretária"
   | "Administrativo advogado"
   | "Administrativo contador";
 
@@ -50,6 +53,20 @@ export const BRIGADISTAS: Brigadista[] = [
     iniciais: "AB",
   },
   {
+    nome: "Anderson Luis de Souza Maia",
+    matricula: "104646",
+    graduacao: "Brigadista N1",
+    tipoSanguineo: "A+",
+    iniciais: "AM",
+  },
+  {
+    nome: "Antônio Carlos Freitas Pinto",
+    matricula: "100303",
+    graduacao: "Inspetor N1",
+    tipoSanguineo: "A+",
+    iniciais: "AP",
+  },
+  {
     nome: "Carlos Eduardo Campos de Lima",
     matricula: "101010",
     graduacao: "Inspetor ambiental",
@@ -76,6 +93,13 @@ export const BRIGADISTAS: Brigadista[] = [
     graduacao: "Brigadista N1",
     tipoSanguineo: "B+",
     iniciais: "FS",
+  },
+  {
+    nome: "Franciely",
+    matricula: "104545",
+    graduacao: "Inspetora Administrativa — Secretária",
+    tipoSanguineo: "A−",
+    iniciais: "F",
   },
   {
     nome: "Jorge Luiz Mariano Batista",
@@ -148,6 +172,13 @@ export const BRIGADISTAS: Brigadista[] = [
     iniciais: "RS",
   },
   {
+    nome: "Rafael Frazão",
+    matricula: "102222",
+    graduacao: "Chefe de Esquadrão",
+    tipoSanguineo: "A+",
+    iniciais: "RF",
+  },
+  {
     nome: "Valnei de Azevedo Misael",
     matricula: "103838",
     graduacao: "Brigadista",
@@ -161,16 +192,26 @@ export const BRIGADISTAS: Brigadista[] = [
     tipoSanguineo: "B+",
     iniciais: "VR",
   },
+  {
+    nome: "Vander Gama de Souza",
+    matricula: "104444",
+    graduacao: "Inspetor N1",
+    tipoSanguineo: "A+",
+    iniciais: "VS",
+  },
 ];
 
 export const GRADUACOES: Graduacao[] = [
   "Superintendente de Brigada",
   "Superintendente",
+  "Chefe de Esquadrão",
   "Inspetor ambiental",
   "Inspetor",
+  "Inspetor N1",
   "Brigadista N1",
   "Brigadista",
   "Monitor ambiental",
+  "Inspetora Administrativa — Secretária",
   "Administrativo advogado",
   "Administrativo contador",
 ];
