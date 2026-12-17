@@ -12,9 +12,9 @@ describe("CadastroBrigadistas", () => {
   it("mostra o resumo do cadastro", () => {
     render(<CadastroBrigadistas />);
 
-    expect(screen.getByText("25")).toBeInTheDocument();
+    expect(screen.getByText("26")).toBeInTheDocument();
     expect(screen.getByText("brigadistas cadastrados")).toBeInTheDocument();
-    expect(screen.getByText("12")).toBeInTheDocument();
+    expect(screen.getByText("13")).toBeInTheDocument();
     expect(screen.getByText("graduações diferentes")).toBeInTheDocument();
     expect(screen.getByText("4")).toBeInTheDocument();
     expect(screen.getByText("tipos sanguíneos na equipe")).toBeInTheDocument();
@@ -23,9 +23,9 @@ describe("CadastroBrigadistas", () => {
   it("lista todos os brigadistas inicialmente", () => {
     render(<CadastroBrigadistas />);
 
-    expect(cartoes()).toHaveLength(25);
+    expect(cartoes()).toHaveLength(26);
     expect(
-      screen.getByText("Mostrando os 25 brigadistas.")
+      screen.getByText("Mostrando os 26 brigadistas.")
     ).toBeInTheDocument();
     expect(screen.getByText("Alexandre Carmo da Costa")).toBeInTheDocument();
   });
@@ -46,7 +46,7 @@ describe("CadastroBrigadistas", () => {
       })
     ).toBeInTheDocument();
     expect(
-      screen.getByText("Mostrando 1 de 25 brigadistas.")
+      screen.getByText("Mostrando 1 de 26 brigadistas.")
     ).toBeInTheDocument();
   });
 
@@ -74,7 +74,7 @@ describe("CadastroBrigadistas", () => {
 
     expect(cartoes()).toHaveLength(6);
     expect(
-      screen.getByText("Mostrando 6 de 25 brigadistas.")
+      screen.getByText("Mostrando 6 de 26 brigadistas.")
     ).toBeInTheDocument();
   });
 
@@ -103,7 +103,7 @@ describe("CadastroBrigadistas", () => {
     );
     await user.click(screen.getByText("Limpar busca e filtro"));
 
-    expect(cartoes()).toHaveLength(25);
+    expect(cartoes()).toHaveLength(26);
     expect(screen.getByLabelText("Buscar por nome ou matrícula")).toHaveValue(
       ""
     );
