@@ -10,7 +10,8 @@ export type Graduacao =
   | "Monitor ambiental"
   | "Inspetora Administrativa — Secretária"
   | "Administrativo advogado"
-  | "Administrativo contador";
+  | "Administrativo contador"
+  | "Inspetor administrativo";
 
 export type TipoSanguineo =
   "A+" | "A−" | "B+" | "B−" | "AB+" | "AB−" | "O+" | "O−";
@@ -86,6 +87,13 @@ export const BRIGADISTAS: Brigadista[] = [
     graduacao: "Brigadista N1",
     tipoSanguineo: "A+",
     iniciais: "DC",
+  },
+  {
+    nome: "Diego Douglas Monsores Andrade",
+    matricula: "104747",
+    graduacao: "Inspetor administrativo",
+    tipoSanguineo: "A+",
+    iniciais: "DA",
   },
   {
     nome: "Fabio Lima da Silva",
@@ -214,6 +222,7 @@ export const GRADUACOES: Graduacao[] = [
   "Inspetora Administrativa — Secretária",
   "Administrativo advogado",
   "Administrativo contador",
+  "Inspetor administrativo",
 ];
 
 export function getTotalBrigadistas(): number {
