@@ -23,8 +23,8 @@ describe("JSON-LD", () => {
     expect(page["@type"]).toBe("CollectionPage");
     expect(page.inLanguage).toBe("pt-BR");
     expect(page.mainEntity["@type"]).toBe("ItemList");
-    expect(page.mainEntity.numberOfItems).toBe(25);
-    expect(page.mainEntity.itemListElement).toHaveLength(25);
+    expect(page.mainEntity.numberOfItems).toBe(26);
+    expect(page.mainEntity.itemListElement).toHaveLength(26);
     expect(page.mainEntity.itemListElement[0].item).toMatchObject({
       "@type": "Person",
       name: "Alex Carmo da Assunção",
