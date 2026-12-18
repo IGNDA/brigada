@@ -34,7 +34,7 @@ describe("CadastroBrigadistas", () => {
     render(<CadastroBrigadistas />);
 
     expect(screen.getByText("Flora")).toBeInTheDocument();
-    expect(screen.getByText("Matrícula 104545")).toBeInTheDocument();
+    expect(screen.getByText("104545")).toBeInTheDocument();
     expect(screen.getByText("Selo FAO")).toBeInTheDocument();
   });
 
