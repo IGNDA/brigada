@@ -22,6 +22,7 @@ export interface Brigadista {
   graduacao: Graduacao;
   tipoSanguineo: TipoSanguineo;
   iniciais: string;
+  selos?: string[];
 }
 
 export const BRIGADISTAS: Brigadista[] = [
@@ -103,11 +104,12 @@ export const BRIGADISTAS: Brigadista[] = [
     iniciais: "FS",
   },
   {
-    nome: "Franciely",
+    nome: "Flora",
     matricula: "104545",
     graduacao: "Inspetora Administrativa — Secretária",
     tipoSanguineo: "A−",
     iniciais: "F",
+    selos: ["FAO"],
   },
   {
     nome: "Jorge Luiz Mariano Batista",
