@@ -191,6 +191,14 @@ export default function CadastroBrigadistas() {
                     <p className="mt-1 inline-flex rounded-full bg-forest-100 px-2.5 py-0.5 text-xs font-semibold text-forest-800">
                       {brigadista.graduacao}
                     </p>
+                    {brigadista.selos?.map((selo) => (
+                      <p
+                        key={selo}
+                        className="ml-1.5 mt-1 inline-flex rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-amber-800 ring-1 ring-amber-300"
+                      >
+                        Selo {selo}
+                      </p>
+                    ))}
                   </div>
                 </div>
 
