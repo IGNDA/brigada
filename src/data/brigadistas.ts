@@ -2,7 +2,7 @@ export type Graduacao =
   | "Superintendente de Brigada"
   | "Superintendente"
   | "Chefe de Esquadrão"
-  |  "Capitão Instrutor"
+  | "Capitão Instrutor"
   | "Inspetor ambiental"
   | "Inspetor"
   | "Inspetor N1"
