@@ -30,6 +30,14 @@ describe("CadastroBrigadistas", () => {
     expect(screen.getByText("Alexandre Carmo da Costa")).toBeInTheDocument();
   });
 
+  it("mostra Flora com selo FAO no cartão 104545", () => {
+    render(<CadastroBrigadistas />);
+
+    expect(screen.getByText("Flora")).toBeInTheDocument();
+    expect(screen.getByText("Matrícula 104545")).toBeInTheDocument();
+    expect(screen.getByText("Selo FAO")).toBeInTheDocument();
+  });
+
   it("busca brigadista pelo nome", async () => {
     const user = userEvent.setup();
     render(<CadastroBrigadistas />);
