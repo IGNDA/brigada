@@ -2,6 +2,7 @@ export type Graduacao =
   | "Superintendente de Brigada"
   | "Superintendente"
   | "Chefe de Esquadrão"
+  |  "Capitão Instrutor"
   | "Inspetor ambiental"
   | "Inspetor"
   | "Inspetor N1"
@@ -126,6 +127,13 @@ export const BRIGADISTAS: Brigadista[] = [
     iniciais: "JS",
   },
   {
+    nome: "Kleber Vieira Maia",
+    matricula: "104848",
+    graduacao: "Capitão Instrutor",
+    tipoSanguineo: "AB−",
+    iniciais: "KM",
+  },
+  {
     nome: "Leandro Velloso dos Santos",
     matricula: "100101",
     graduacao: "Superintendente de Brigada",
@@ -215,6 +223,7 @@ export const GRADUACOES: Graduacao[] = [
   "Superintendente de Brigada",
   "Superintendente",
   "Chefe de Esquadrão",
+  "Capitão Instrutor",
   "Inspetor ambiental",
   "Inspetor",
   "Inspetor N1",
