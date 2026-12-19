@@ -105,6 +105,13 @@ export const BRIGADISTAS: Brigadista[] = [
     iniciais: "FS",
   },
   {
+    nome: "Fábio da Silva de Souza",
+    matricula: "104949",
+    graduacao: "Inspetor N1",
+    tipoSanguineo: "O+",
+    iniciais: "FS",
+  },
+  {
     nome: "Flora",
     matricula: "104545",
     graduacao: "Inspetora Administrativa — Secretária",
