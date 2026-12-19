@@ -177,7 +177,7 @@ export const BRIGADISTAS: Brigadista[] = [
   },
   {
     nome: "Mauro Angelo Torres dos Santos",
-    matricula: "100201",
+    matricula: "100202",
     graduacao: "Superintendente",
     tipoSanguineo: "O+",
     iniciais: "MS",
