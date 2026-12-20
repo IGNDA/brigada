@@ -5,7 +5,11 @@ import Footer from "@/components/footer";
 describe("Footer", () => {
   it("exibe o nome da brigada", () => {
     render(<Footer />);
-    expect(screen.getByText("Brigada Ivan Moraes")).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /1ª Brigada de Operações Florestais RJ — Brigada Ivan Moraes/,
+      )
+    ).toBeInTheDocument();
   });
 
   it("exibe a indicação de copyright com o ano atual", () => {
@@ -16,16 +20,35 @@ describe("Footer", () => {
     ).toBeInTheDocument();
   });
 
-  it("exibe a localização da brigada", () => {
+  it("exibe endereço, contatos e lema da brigada", () => {
     render(<Footer />);
-    expect(screen.getByText("Rio de Janeiro · Brasil")).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /Rua General Freitas Duarte, nº 55, Moriçaba, Senador Vasconcelos,/,
+      )
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/Rio de Janeiro - RJ, CEP 23013-030/)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "contato@brigadaignda.org.br" })
+    ).toHaveAttribute("href", "mailto:contato@brigadaignda.org.br");
+    expect(
+      screen.getByRole("link", { name: "(21) 96695-6140" })
+    ).toHaveAttribute("href", "tel:+5521966956140");
+    expect(
+      screen.getByText(/Protegendo o hoje para garantir o amanhã/)
+    ).toBeInTheDocument();
   });
 
   it("exibe o nome completo da instituição", () => {
     render(<Footer />);
     expect(
-      screen.getByText("Instituto Guarda Nacional de Defesa Ambiental")
+      screen.getByText(
+        /Instituto Guarda Nacional de Defesa Ambiental \(IGNDA\)/,
+      )
     ).toBeInTheDocument();
+    expect(screen.getByText(/CNPJ 54\.406\.656\/0001-38/)).toBeInTheDocument();
   });
 
   it("exibe o menu de Entretenimento com o link de jogos e cada jogo", () => {
