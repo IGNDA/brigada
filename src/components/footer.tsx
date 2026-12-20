@@ -37,8 +37,8 @@ export default function Footer() {
             1ª Brigada de Operações Florestais RJ — Brigada Ivan Moraes
           </p>
           <p className="text-sm text-forest-600">
-            Av. de Santa Cruz, 11993, Senador Vasconcelos,
-            Rio de Janeiro - RJ, CEP 23012-135
+            Av. de Santa Cruz, 11993, Senador Vasconcelos, Rio de Janeiro - RJ,
+            CEP 23012-135
           </p>
           <p className="mt-1 text-sm text-forest-600">
             <a
