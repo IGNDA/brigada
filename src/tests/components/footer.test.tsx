@@ -23,12 +23,10 @@ describe("Footer", () => {
   it("exibe endereço, contatos e lema da brigada", () => {
     render(<Footer />);
     expect(
-      screen.getByText(
-        /Rua General Freitas Duarte, nº 55, Moriçaba, Senador Vasconcelos,/
-      )
+      screen.getByText(/Av. de Santa Cruz, 11993, Senador Vasconcelos,/)
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/Rio de Janeiro - RJ, CEP 23013-030/)
+      screen.getByText(/Rio de Janeiro - RJ, CEP 23012-135/)
     ).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: "contato@brigadaignda.org.br" })
