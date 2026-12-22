@@ -81,8 +81,8 @@ export default function Ocorrencias() {
             aria-pressed={filter === key}
             className={`border px-4 py-2 text-xs font-bold tracking-[0.18em] uppercase transition ${
               filter === key
-                ? "border-forest-950 bg-forest-950 text-white"
-                : "border-forest-950/25 bg-white text-forest-950 hover:border-forest-950"
+                ? "border-emerald-950 bg-emerald-950 text-white"
+                : "border-emerald-950/25 bg-white text-emerald-950 hover:border-emerald-950"
             }`}
           >
             {label}
@@ -91,11 +91,11 @@ export default function Ocorrencias() {
       </div>
 
       {loading ? (
-        <p className="border-l-4 border-amber-400 bg-forest-50 px-5 py-4 font-semibold text-forest-900">
+        <p className="border-l-4 border-amber-400 bg-emerald-50 px-5 py-4 font-semibold text-emerald-900">
           Carregando ocorrências realizadas…
         </p>
       ) : albums.length === 0 ? (
-        <p className="border-l-4 border-amber-400 bg-forest-50 px-5 py-4 font-semibold text-forest-900">
+        <p className="border-l-4 border-amber-400 bg-emerald-50 px-5 py-4 font-semibold text-emerald-900">
           Nenhuma ocorrência publicada nesta categoria até o momento.
         </p>
       ) : (
@@ -105,7 +105,7 @@ export default function Ocorrencias() {
             const date = formatDate(first.date || first.createdAt);
             const expanded = open === key;
             return (
-              <article key={key} className="overflow-hidden border border-forest-950/15 bg-white shadow-sm">
+              <article key={key} className="overflow-hidden border border-emerald-950/15 bg-white shadow-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={itemImageUrl(first)}
@@ -114,11 +114,11 @@ export default function Ocorrencias() {
                   className="aspect-[4/3] w-full object-cover"
                 />
                 <div className="border-t-4 border-amber-400 p-6">
-                  <p className="text-[11px] font-bold tracking-[0.22em] text-forest-700 uppercase">
+                  <p className="text-[11px] font-bold tracking-[0.22em] text-emerald-700 uppercase">
                     {CATEGORIES[category] ?? category}
                     {date ? ` · ${date}` : ""}
                   </p>
-                  <h3 className="mt-2 text-xl font-extrabold tracking-tight text-forest-950 uppercase">
+                  <h3 className="mt-2 text-xl font-extrabold tracking-tight text-emerald-950 uppercase">
                     {first.title}
                   </h3>
                   {first.description ? (
@@ -131,7 +131,7 @@ export default function Ocorrencias() {
                     type="button"
                     onClick={() => setOpen(expanded ? null : key)}
                     aria-expanded={expanded}
-                    className="mt-5 border border-forest-950 px-4 py-2 text-xs font-bold tracking-[0.18em] text-forest-950 uppercase transition hover:bg-forest-950 hover:text-white"
+                    className="mt-5 border border-emerald-950 px-4 py-2 text-xs font-bold tracking-[0.18em] text-emerald-950 uppercase transition hover:bg-emerald-950 hover:text-white"
                   >
                     {expanded ? "Fechar registro" : "Ver fotos da ocorrência"}
                   </button>
