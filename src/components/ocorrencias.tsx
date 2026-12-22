@@ -1,0 +1,160 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { fetchGallery } from "@/lib/api";
+import {
+  CATEGORIES,
+  itemImageUrl,
+  type GalleryCategory,
+  type GalleryItem,
+} from "@/lib/gallery";
+
+type Filter = "all" | "incendios" | "resgates";
+
+const FILTERS: { key: Filter; label: string }[] = [
+  { key: "all", label: "Todas as ocorrências" },
+  { key: "incendios", label: "Combate a incêndios" },
+  { key: "resgates", label: "Resgate de fauna" },
+];
+
+function formatDate(value?: string) {
+  if (!value) return "";
+  const date = new Date(value.length === 10 ? `${value}T12:00:00` : value);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toLocaleDateString("pt-BR");
+}
+
+export default function Ocorrencias() {
+  const [items, setItems] = useState<GalleryItem[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [filter, setFilter] = useState<Filter>("all");
+  const [open, setOpen] = useState<string | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    fetchGallery()
+      .then((manifest) => {
+        if (!active) return;
+        setItems(
+          (manifest.items ?? []).filter(
+            (item) =>
+              item.category === "incendios" || item.category === "resgates",
+          ),
+        );
+      })
+      .catch(() => {
+        if (active) setItems([]);
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const albums = useMemo(() => {
+    const visible =
+      filter === "all"
+        ? items
+        : items.filter((item) => item.category === filter);
+    const grouped = new Map<string, GalleryItem[]>();
+    for (const item of visible) {
+      const key = `${item.category}::${item.title}`;
+      grouped.set(key, [...(grouped.get(key) ?? []), item]);
+    }
+    return Array.from(grouped.entries()).map(([key, photos]) => ({
+      key,
+      photos,
+      first: photos[0],
+    }));
+  }, [filter, items]);
+
+  return (
+    <div>
+      <div className="mb-10 flex flex-wrap gap-2" role="group" aria-label="Filtrar ocorrências">
+        {FILTERS.map(({ key, label }) => (
+          <button
+            key={key}
+            type="button"
+            onClick={() => setFilter(key)}
+            aria-pressed={filter === key}
+            className={`border px-4 py-2 text-xs font-bold tracking-[0.18em] uppercase transition ${
+              filter === key
+                ? "border-forest-950 bg-forest-950 text-white"
+                : "border-forest-950/25 bg-white text-forest-950 hover:border-forest-950"
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      {loading ? (
+        <p className="border-l-4 border-amber-400 bg-forest-50 px-5 py-4 font-semibold text-forest-900">
+          Carregando ocorrências realizadas…
+        </p>
+      ) : albums.length === 0 ? (
+        <p className="border-l-4 border-amber-400 bg-forest-50 px-5 py-4 font-semibold text-forest-900">
+          Nenhuma ocorrência publicada nesta categoria até o momento.
+        </p>
+      ) : (
+        <div className="grid gap-8 md:grid-cols-2">
+          {albums.map(({ key, photos, first }) => {
+            const category = first.category as GalleryCategory;
+            const date = formatDate(first.date || first.createdAt);
+            const expanded = open === key;
+            return (
+              <article key={key} className="overflow-hidden border border-forest-950/15 bg-white shadow-sm">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={itemImageUrl(first)}
+                  alt={first.title}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <div className="border-t-4 border-amber-400 p-6">
+                  <p className="text-[11px] font-bold tracking-[0.22em] text-forest-700 uppercase">
+                    {CATEGORIES[category] ?? category}
+                    {date ? ` · ${date}` : ""}
+                  </p>
+                  <h3 className="mt-2 text-xl font-extrabold tracking-tight text-forest-950 uppercase">
+                    {first.title}
+                  </h3>
+                  {first.description ? (
+                    <p className="mt-3 leading-relaxed text-neutral-700">{first.description}</p>
+                  ) : null}
+                  <p className="mt-3 text-sm font-semibold text-neutral-600">
+                    {photos.length} {photos.length === 1 ? "foto publicada" : "fotos publicadas"}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setOpen(expanded ? null : key)}
+                    aria-expanded={expanded}
+                    className="mt-5 border border-forest-950 px-4 py-2 text-xs font-bold tracking-[0.18em] text-forest-950 uppercase transition hover:bg-forest-950 hover:text-white"
+                  >
+                    {expanded ? "Fechar registro" : "Ver fotos da ocorrência"}
+                  </button>
+                  {expanded ? (
+                    <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
+                      {photos.map((photo) => (
+                        /* eslint-disable-next-line @next/next/no-img-element */
+                        <img
+                          key={photo.id}
+                          src={itemImageUrl(photo)}
+                          alt={photo.title}
+                          loading="lazy"
+                          className="aspect-square w-full object-cover"
+                        />
+                      ))}
+                    </div>
+                  ) : null}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
