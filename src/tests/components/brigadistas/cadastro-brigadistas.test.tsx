@@ -30,12 +30,16 @@ describe("CadastroBrigadistas", () => {
     expect(screen.getByText("Alexandre Carmo da Costa")).toBeInTheDocument();
   });
 
-  it("mostra Flora com selo FAO no cartão 104545", () => {
+  it("mostra Leandro com selos FAO e ONU e Flora sem selo FAO", () => {
     render(<CadastroBrigadistas />);
 
+    expect(screen.getByText("Leandro Velloso dos Santos")).toBeInTheDocument();
+    expect(screen.getByText("100101")).toBeInTheDocument();
+    expect(screen.getByText("Selo FAO")).toBeInTheDocument();
+    expect(screen.getByText("Selo ONU")).toBeInTheDocument();
     expect(screen.getByText("Flora")).toBeInTheDocument();
     expect(screen.getByText("104545")).toBeInTheDocument();
-    expect(screen.getByText("Selo FAO")).toBeInTheDocument();
+    expect(screen.getByText(/certificados pessoais/)).toBeInTheDocument();
   });
 
   it("busca brigadista pelo nome", async () => {
