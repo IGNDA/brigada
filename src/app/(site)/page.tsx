@@ -219,7 +219,8 @@ export default function Home() {
           {[
             ["Quem somos", urls.quemSomos()],
             ["Nossa atuação", urls.atuacao()],
-            ["Ocorrências realizadas", urls.ocorrencias()], ["Nossos trabalhos", urls.gallery()],
+            ["Ocorrências realizadas", urls.ocorrencias()],
+              ["Nossos trabalhos", urls.gallery()],
             ["Jogos e quiz para crianças", urls.jogosQuiz()],
             ["Perguntas frequentes", urls.faq()],
             ["Cadastro de voluntários", urls.cadastro()],
