@@ -72,7 +72,11 @@ export default function Ocorrencias() {
 
   return (
     <div>
-      <div className="mb-10 flex flex-wrap gap-2" role="group" aria-label="Filtrar ocorrências">
+      <div
+        className="mb-10 flex flex-wrap gap-2"
+        role="group"
+        aria-label="Filtrar ocorrências"
+      >
         {FILTERS.map(({ key, label }) => (
           <button
             key={key}
@@ -105,7 +109,10 @@ export default function Ocorrencias() {
             const date = formatDate(first.date || first.createdAt);
             const expanded = open === key;
             return (
-              <article key={key} className="overflow-hidden border border-emerald-950/15 bg-white shadow-sm">
+              <article
+                key={key}
+                className="overflow-hidden border border-emerald-950/15 bg-white shadow-sm"
+              >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={itemImageUrl(first)}
@@ -122,10 +129,15 @@ export default function Ocorrencias() {
                     {first.title}
                   </h3>
                   {first.description ? (
-                    <p className="mt-3 leading-relaxed text-neutral-700">{first.description}</p>
+                    <p className="mt-3 leading-relaxed text-neutral-700">
+                      {first.description}
+                    </p>
                   ) : null}
                   <p className="mt-3 text-sm font-semibold text-neutral-600">
-                    {photos.length} {photos.length === 1 ? "foto publicada" : "fotos publicadas"}
+                    {photos.length}{" "}
+                    {photos.length === 1
+                      ? "foto publicada"
+                      : "fotos publicadas"}
                   </p>
                   <button
                     type="button"
