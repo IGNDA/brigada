@@ -55,7 +55,7 @@ export const urlsFull = {
   faq: () => fullUrl("/faq"),
   jogos: () => fullUrl("/jogos"),
   jogosQuiz: () => fullUrl("/jogos/quiz"),
-  jogosForca: () => fullUrl("/jogos/forca"),
+  jogosCacaPalavras: () => fullUrl("/jogos/caca-palavras"), jogosIncendio: () => fullUrl("/jogos/incendio"), jogosForca: () => fullUrl("/jogos/forca"),
   jogosMemoria: () => fullUrl("/jogos/memoria"),
   jogosQuebraCabeca: () => fullUrl("/jogos/quebra-cabeca"),
   admin: () => fullUrl("/admin"),
