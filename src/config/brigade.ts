@@ -18,10 +18,10 @@ export const BRIGADE_CONFIG = {
   certificadosUrl:
     "https://muse.ai/s/cadastro-da-brigada-publico-cxf6xoxkxvxenxvfg/4IDU89W3BuRovJF-m16SbqmpjEPgI38yEHLErFCAn60",
   seo: {
-    defaultTitle: "Brigada Ivan Moraes — Proteção ambiental no Rio de Janeiro",
-    template: "%s | Brigada Ivan Moraes",
+    defaultTitle: "Brigada Ivan Moraes — Instituto Guarda Nacional de Defesa Ambiental",
+    template: "%s | Brigada Ivan Moraes — Instituto Guarda Nacional de Defesa Ambiental",
     description:
-      "Brigada Ivan Moraes — Brigada voluntária de proteção ambiental no Rio de Janeiro. Resgate de fauna silvestre, combate a incêndios florestais, educação ambiental e retirada segura de enxames.",
+      "Brigada Ivan Moraes — Instituto Guarda Nacional de Defesa Ambiental: brigada voluntária de proteção ambiental no Rio de Janeiro. Ocorrências de combate a incêndios florestais, resgate de fauna silvestre e educação ambiental.",
   },
 } as const;
 
