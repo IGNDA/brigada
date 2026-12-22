@@ -6,9 +6,7 @@ module.exports = {
   trailingSlash: true,
   exclude: ["/admin", "/admin/", "/admin/**", "/server-sitemap.xml"],
   robotsTxtOptions: {
-    policies: [
-      { userAgent: "*", allow: "/", disallow: "/admin/" },
-    ],
+    policies: [{ userAgent: "*", allow: "/", disallow: "/admin/" }],
   },
   transform: async (config, path) => {
     const priorityMap = {
