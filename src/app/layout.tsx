@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: BRIGADE_CONFIG.seo.defaultTitle,
     description: BRIGADE_CONFIG.seo.description,
-    siteName: BRIGADE_CONFIG.name,
+    siteName: BRIGADE_CONFIG.fullName,
     locale: "pt_BR",
     images: [
       {
