@@ -6,7 +6,7 @@ export const BRIGADE_CONFIG = {
   instituteName: "Instituto Guarda Nacional de Defesa Ambiental",
   motto: "Prevenir · Combater · Salvar",
   slogan:
-    "Brigada voluntária de proteção ambiental no Rio de Janeiro.",
+    "Protegendo o hoje para garantir o amanhã.",
   teamSize: 28,
   address:
     "Av. de Santa Cruz, 11993, Senador Vasconcelos, Rio de Janeiro - RJ, CEP 23012-135",
