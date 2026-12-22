@@ -1,0 +1,103 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Ocorrencias from "@/components/ocorrencias";
+import { BRIGADE_CONFIG } from "@/config/brigade";
+import { urls } from "@/lib/urls";
+
+const description =
+  "Ocorrências realizadas pela Brigada Ivan Moraes – Instituto Guarda Nacional de Defesa Ambiental: registros públicos de combate a incêndios florestais e resgate de fauna silvestre, com fotos já publicadas pela Brigada.";
+
+export const metadata: Metadata = {
+  title: "Ocorrências realizadas — incêndios florestais e resgate de fauna",
+  description,
+  alternates: { canonical: "/ocorrencias/" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    title: `Ocorrências realizadas | ${BRIGADE_CONFIG.fullName}`,
+    description,
+    url: "/ocorrencias/",
+    siteName: BRIGADE_CONFIG.fullName,
+    locale: "pt_BR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Ocorrências realizadas | ${BRIGADE_CONFIG.fullName}`,
+    description,
+  },
+};
+
+const frentes = [
+  {
+    titulo: "Combate a incêndios florestais",
+    texto:
+      "Apoio ao combate a incêndios florestais e em vegetação, com atuação em campo, prevenção e orientação às comunidades.",
+  },
+  {
+    titulo: "Resgate de fauna silvestre",
+    texto:
+      "Resgate e apoio ao manejo de animais silvestres em risco, em áreas urbanas e naturais, com encaminhamento responsável.",
+  },
+];
+
+export default function OcorrenciasPage() {
+  return (
+    <main>
+      <section className="bg-forest-950 text-white">
+        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
+          <p className="border-l-4 border-amber-400 pl-4 text-xs font-bold tracking-[0.28em] text-amber-300 uppercase">
+            Registro operacional · Página pública
+          </p>
+          <h1 className="mt-6 max-w-3xl text-4xl font-extrabold tracking-tight uppercase sm:text-5xl">
+            Ocorrências realizadas
+          </h1>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-forest-50">
+            Combate a incêndios florestais e resgate de fauna silvestre pela{" "}
+            {BRIGADE_CONFIG.fullName}. Esta página reúne somente registros e
+            fotos já publicados pela Brigada em seus trabalhos.
+          </p>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            {frentes.map((frente) => (
+              <article
+                key={frente.titulo}
+                className="border border-white/20 border-t-4 border-t-amber-400 bg-white/5 p-6"
+              >
+                <h2 className="font-extrabold tracking-wide uppercase">{frente.titulo}</h2>
+                <p className="mt-3 leading-relaxed text-forest-50">{frente.texto}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-14 sm:py-16">
+        <p className="text-xs font-bold tracking-[0.28em] text-forest-700 uppercase">
+          Missões em campo
+        </p>
+        <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-forest-950 uppercase">
+          Registros publicados
+        </h2>
+        <p className="mt-4 mb-10 max-w-3xl leading-relaxed text-neutral-700">
+          Selecione uma frente de atuação para consultar os álbuns públicos de
+          incêndios e de resgates. Títulos, datas, descrições e fotografias são
+          os mesmos já divulgados pela Brigada.
+        </p>
+        <Ocorrencias />
+        <div className="mt-12 flex flex-wrap gap-3 border-t border-forest-950/15 pt-8">
+          <Link
+            href={urls.atuacao()}
+            className="bg-forest-950 px-5 py-3 text-xs font-bold tracking-[0.18em] text-white uppercase transition hover:bg-forest-800"
+          >
+            Conhecer nossa atuação
+          </Link>
+          <Link
+            href={urls.gallery()}
+            className="border border-forest-950 px-5 py-3 text-xs font-bold tracking-[0.18em] text-forest-950 uppercase transition hover:bg-forest-950 hover:text-white"
+          >
+            Ver todos os trabalhos
+          </Link>
+        </div>
+      </section>
+    </main>
+  );
+}
