@@ -13,8 +13,8 @@ const navItems: NavItem[] = [
   { label: "Início", href: urls.home() },
   { label: "Quem somos", href: urls.quemSomos() },
   { label: "Nossa atuação", href: urls.atuacao() },
-  
-{ label: "Ocorrências", href: urls.ocorrencias() },  { label: "Nossos trabalhos", href: urls.gallery() },
+  { label: "Ocorrências", href: urls.ocorrencias() },
+  { label: "Nossos trabalhos", href: urls.gallery() },
   { label: "Perguntas frequentes", href: urls.faq() },
   { label: "Cadastro e Certificados", href: urls.cadastro() },
 ];
