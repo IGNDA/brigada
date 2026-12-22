@@ -12,8 +12,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     },
   });
   const data = (await res.json().catch(() => null)) as
-    | (T & { error?: string })
-    | null;
+    (T & { error?: string }) | null;
   if (res.status === 401) {
     const message =
       data && "error" in data && data.error && data.error !== "Não autorizado"

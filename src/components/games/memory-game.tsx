@@ -63,8 +63,8 @@ export default function MemoryGame() {
     setFlipped(nextFlipped);
     if (nextFlipped.length === 2) {
       setMoves((m) => m + 1);
-      const [first, second] = nextFlipped.map(
-        (k) => deck.find((c) => c.key === k)!
+      const [first, second] = nextFlipped.map((k) =>
+        deck.find((c) => c.key === k)!
       );
       if (first.cardId === second.cardId) {
         const newMatched = [...matched, first.cardId];

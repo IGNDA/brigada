@@ -15,14 +15,7 @@ export type Graduacao =
   | "Inspetor administrativo";
 
 export type TipoSanguineo =
-  | "A+"
-  | "A−"
-  | "B+"
-  | "B−"
-  | "AB+"
-  | "AB−"
-  | "O+"
-  | "O−";
+  "A+" | "A−" | "B+" | "B−" | "AB+" | "AB−" | "O+" | "O−";
 
 export interface Brigadista {
   nome: string;
