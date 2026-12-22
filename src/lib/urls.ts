@@ -37,7 +37,7 @@ export const urls = {
   faq: () => url("/faq"),
   jogos: () => url("/jogos"),
   jogosQuiz: () => url("/jogos/quiz"),
-  jogosForca: () => url("/jogos/forca"),
+  jogosCacaPalavras: () => url("/jogos/caca-palavras"), jogosIncendio: () => url("/jogos/incendio"), jogosForca: () => url("/jogos/forca"),
   jogosMemoria: () => url("/jogos/memoria"),
   jogosQuebraCabeca: () => url("/jogos/quebra-cabeca"),
   admin: () => url("/admin"),
