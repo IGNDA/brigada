@@ -1,5 +1,10 @@
 export type GalleryCategory =
-  "cursos" | "eventos" | "resgates" | "incendios" | "educacao" | "outros";
+  | "cursos"
+  | "eventos"
+  | "resgates"
+  | "incendios"
+  | "educacao"
+  | "outros";
 
 export interface GalleryItem {
   id: string;

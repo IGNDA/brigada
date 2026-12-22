@@ -5,8 +5,7 @@ export const BRIGADE_CONFIG = {
   shortName: "Brigada Ivan Moraes",
   instituteName: "Instituto Guarda Nacional de Defesa Ambiental",
   motto: "Prevenir · Combater · Salvar",
-  slogan:
-    "Protegendo o hoje para garantir o amanhã.",
+  slogan: "Protegendo o hoje para garantir o amanhã.",
   teamSize: 28,
   address:
     "Av. de Santa Cruz, 11993, Senador Vasconcelos, Rio de Janeiro - RJ, CEP 23012-135",
