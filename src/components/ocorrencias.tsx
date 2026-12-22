@@ -38,8 +38,8 @@ export default function Ocorrencias() {
         setItems(
           (manifest.items ?? []).filter(
             (item) =>
-              item.category === "incendios" || item.category === "resgates",
-          ),
+              item.category === "incendios" || item.category === "resgates"
+          )
         );
       })
       .catch(() => {

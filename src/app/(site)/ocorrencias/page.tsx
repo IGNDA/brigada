@@ -83,8 +83,8 @@ export default function OcorrenciasPage() {
         </h2>
         <p className="mt-4 mb-10 max-w-3xl leading-relaxed text-neutral-700">
           Selecione uma frente de atuação para consultar os álbuns públicos de
-          incêndios e de resgates. Títulos, datas, descrições e fotografias
-          são os mesmos já divulgados pela Brigada.
+          incêndios e de resgates. Títulos, datas, descrições e fotografias são
+          os mesmos já divulgados pela Brigada.
         </p>
         <Ocorrencias />
         <div className="mt-12 flex flex-wrap gap-3 border-t border-emerald-950/15 pt-8">
