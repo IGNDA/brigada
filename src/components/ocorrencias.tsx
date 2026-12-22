@@ -115,7 +115,7 @@ export default function Ocorrencias() {
                 />
                 <div className="border-t-4 border-amber-400 p-6">
                   <p className="text-[11px] font-bold tracking-[0.22em] text-emerald-700 uppercase">
-                    {CATEGORIES[category] ?? category}
+                    {CATEGORIES[category]?.label ?? category}
                     {date ? ` · ${date}` : ""}
                   </p>
                   <h3 className="mt-2 text-xl font-extrabold tracking-tight text-emerald-950 uppercase">
