@@ -117,7 +117,6 @@ export const BRIGADISTAS: Brigadista[] = [
     graduacao: "Inspetora Administrativa — Secretária",
     tipoSanguineo: "A−",
     iniciais: "F",
-    selos: ["FAO"],
   },
   {
     nome: "Jorge Luiz Mariano Batista",
@@ -146,6 +145,7 @@ export const BRIGADISTAS: Brigadista[] = [
     graduacao: "Superintendente de Brigada",
     tipoSanguineo: "O+",
     iniciais: "LS",
+    selos: ["FAO", "ONU"],
   },
   {
     nome: "Leomar Silva do Nascimento",
