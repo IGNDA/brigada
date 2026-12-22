@@ -83,7 +83,7 @@ export default function Footer() {
                     className="hover:text-[#e7c65a] hover:underline"
                     href={l.href}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
                     {l.label}
                   </a>
