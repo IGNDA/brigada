@@ -328,3 +328,13 @@ section[id] {
   box-shadow: 0 0 24px rgb(34 197 94 / 0.5);
   transform: translateX(4px);
 }
+/* Reforma institucional militarizada verde-escuro/dourado. Jogos/quiz preservados. */
+:root{--verde-900:#062e1b;--verde-800:#0b3d24;--dourado:#c9a227;--pergaminho:#f5f1e3;--tinta:#17251c}
+body{background:var(--pergaminho);color:var(--tinta)}
+main h1,main h2,main h3{letter-spacing:.02em;text-transform:uppercase}
+main h2{border-left:6px solid var(--dourado);padding-left:.75rem}
+main article{border-radius:.25rem!important}
+main a[class*='rounded'],main button[class*='rounded']{border-radius:.25rem!important;text-transform:uppercase;letter-spacing:.04em}
+main input,main select,main textarea{border-radius:.25rem!important}
+.rank-stripes{display:inline-flex;gap:3px}.rank-stripes i{display:block;width:18px;height:5px;background:var(--dourado);transform:skewX(-24deg)}
+::selection{background:var(--dourado);color:var(--verde-900)}
