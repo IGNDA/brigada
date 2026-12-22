@@ -62,8 +62,12 @@ export default function OcorrenciasPage() {
                 key={frente.titulo}
                 className="border border-white/20 border-t-4 border-t-amber-400 bg-white/5 p-6"
               >
-                <h2 className="font-extrabold tracking-wide uppercase">{frente.titulo}</h2>
-                <p className="mt-3 leading-relaxed text-emerald-50">{frente.texto}</p>
+                <h2 className="font-extrabold tracking-wide uppercase">
+                  {frente.titulo}
+                </h2>
+                <p className="mt-3 leading-relaxed text-emerald-50">
+                  {frente.texto}
+                </p>
               </article>
             ))}
           </div>
@@ -79,8 +83,8 @@ export default function OcorrenciasPage() {
         </h2>
         <p className="mt-4 mb-10 max-w-3xl leading-relaxed text-neutral-700">
           Selecione uma frente de atuação para consultar os álbuns públicos de
-          incêndios e de resgates. Títulos, datas, descrições e fotografias são
-          os mesmos já divulgados pela Brigada.
+          incêndios e de resgates. Títulos, datas, descrições e fotografias
+          são os mesmos já divulgados pela Brigada.
         </p>
         <Ocorrencias />
         <div className="mt-12 flex flex-wrap gap-3 border-t border-emerald-950/15 pt-8">
