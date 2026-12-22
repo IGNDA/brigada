@@ -7,7 +7,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 shadow-lg">
       <div className="bg-[#062e1b] text-[#e7c65a]">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] sm:px-6">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] sm:px-6">
           <span>Prevenir · Combater · Salvar</span>
           <span className="hidden sm:inline">
             Organização voluntária — sem vínculo governamental
@@ -20,7 +20,7 @@ export default function Header() {
         </div>
       </div>
       <div className="border-b-4 border-[#c9a227] bg-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
           <Link href={urls.home()} className="flex min-w-0 items-center gap-3">
             <Image
               src={asset("/assets/global/logo.svg")}
@@ -34,7 +34,7 @@ export default function Header() {
               <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#14532d]">
                 {BRIGADE_CONFIG.instituteName}
               </span>
-              <span className="truncate text-lg font-black uppercase tracking-wide text-[#062e1b] sm:text-2xl">
+              <span className="text-lg font-black uppercase tracking-wide text-[#062e1b] sm:text-2xl">
                 {BRIGADE_CONFIG.name}
               </span>
               <span className="text-xs font-semibold uppercase tracking-widest text-neutral-600">
