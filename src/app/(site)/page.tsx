@@ -19,12 +19,12 @@ const frentes = [
   {
     t: "Combate",
     d: "Apoio voluntário organizado no enfrentamento a incêndios florestais e ocorrências ambientais.",
-    h: urls.atuacao(),
+    h: urls.ocorrencias(),
   },
   {
     t: "Salvamento e fauna",
     d: "Cuidado com animais silvestres, resgate e encaminhamento responsável.",
-    h: urls.atuacao(),
+    h: urls.ocorrencias(),
   },
   {
     t: "Educação infantil",
@@ -219,7 +219,7 @@ export default function Home() {
           {[
             ["Quem somos", urls.quemSomos()],
             ["Nossa atuação", urls.atuacao()],
-            ["Nossos trabalhos", urls.gallery()],
+            ["Ocorrências realizadas", urls.ocorrencias()], ["Nossos trabalhos", urls.gallery()],
             ["Jogos e quiz para crianças", urls.jogosQuiz()],
             ["Perguntas frequentes", urls.faq()],
             ["Cadastro de voluntários", urls.cadastro()],
