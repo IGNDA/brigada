@@ -31,7 +31,8 @@ export default function Footer() {
           </p>
           <p className="mt-2 text-sm">
             Organização voluntária da sociedade civil, sem vínculo
-            governamental. Prevenir · Combater · Salvar. Protegendo o hoje para garantir o amanhã.
+            governamental. Prevenir · Combater · Salvar. Protegendo o hoje para
+            garantir o amanhã.
           </p>
         </div>
         <div>
@@ -55,18 +56,20 @@ export default function Footer() {
           <h3 className="font-black uppercase tracking-widest text-[#e7c65a]">
             Entretenimento
           </h3>
-          <nav aria-label="Entretenimento"><ul className="mt-3 space-y-2 text-sm">
-            {entretenimento.map((l) => (
-              <li key={l.label}>
-                <a
-                  className="hover:text-[#e7c65a] hover:underline"
-                  href={l.href}
-                >
-                  {l.label}
-                </a>
-              </li>
-            ))}
-          </ul></nav>
+          <nav aria-label="Entretenimento">
+            <ul className="mt-3 space-y-2 text-sm">
+              {entretenimento.map((l) => (
+                <li key={l.label}>
+                  <a
+                    className="hover:text-[#e7c65a] hover:underline"
+                    href={l.href}
+                  >
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
         <div>
           <h3 className="font-black uppercase tracking-widest text-[#e7c65a]">
@@ -99,7 +102,7 @@ export default function Footer() {
       <div className="border-t border-white/15">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-4 text-xs uppercase tracking-widest sm:px-6">
           <span>
-            © {ano} {BRIGADE_CONFIG.name} 
+            © {ano} {BRIGADE_CONFIG.name}
           </span>
           <span className="rank-stripes" aria-hidden="true">
             <i />
