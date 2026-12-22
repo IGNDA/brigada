@@ -24,7 +24,7 @@ export default function Header() {
           <Link href={urls.home()} className="flex min-w-0 items-center gap-3">
             <Image
               src={asset("/assets/global/logo.svg")}
-              alt={`Logotipo oficial da ${BRIGADE_CONFIG.name}`}
+              alt={`Logotipo da ${BRIGADE_CONFIG.name}`}
               width={64}
               height={64}
               className="h-14 w-14 flex-shrink-0 object-contain sm:h-16 sm:w-16"
