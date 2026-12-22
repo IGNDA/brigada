@@ -163,9 +163,12 @@ export default function CadastroBrigadistas() {
             />
             <span className="sr-only"> (abre em nova aba)</span>
           </a>
+          <p className="mt-3 text-sm text-forest-600">
+            Os selos exibidos nos cartões referem-se a certificados pessoais do
+            brigadista.
+          </p>
         </div>
       </section>
-
       <section
         aria-label="Brigadistas cadastrados"
         className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12"
