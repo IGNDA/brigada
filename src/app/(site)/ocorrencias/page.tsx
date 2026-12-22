@@ -43,7 +43,7 @@ const frentes = [
 export default function OcorrenciasPage() {
   return (
     <main>
-      <section className="bg-forest-950 text-white">
+      <section className="bg-emerald-950 text-white">
         <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
           <p className="border-l-4 border-amber-400 pl-4 text-xs font-bold tracking-[0.28em] text-amber-300 uppercase">
             Registro operacional · Página pública
@@ -51,7 +51,7 @@ export default function OcorrenciasPage() {
           <h1 className="mt-6 max-w-3xl text-4xl font-extrabold tracking-tight uppercase sm:text-5xl">
             Ocorrências realizadas
           </h1>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-forest-50">
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-emerald-50">
             Combate a incêndios florestais e resgate de fauna silvestre pela{" "}
             {BRIGADE_CONFIG.fullName}. Esta página reúne somente registros e
             fotos já publicados pela Brigada em seus trabalhos.
@@ -63,7 +63,7 @@ export default function OcorrenciasPage() {
                 className="border border-white/20 border-t-4 border-t-amber-400 bg-white/5 p-6"
               >
                 <h2 className="font-extrabold tracking-wide uppercase">{frente.titulo}</h2>
-                <p className="mt-3 leading-relaxed text-forest-50">{frente.texto}</p>
+                <p className="mt-3 leading-relaxed text-emerald-50">{frente.texto}</p>
               </article>
             ))}
           </div>
@@ -71,10 +71,10 @@ export default function OcorrenciasPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-14 sm:py-16">
-        <p className="text-xs font-bold tracking-[0.28em] text-forest-700 uppercase">
+        <p className="text-xs font-bold tracking-[0.28em] text-emerald-700 uppercase">
           Missões em campo
         </p>
-        <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-forest-950 uppercase">
+        <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-emerald-950 uppercase">
           Registros publicados
         </h2>
         <p className="mt-4 mb-10 max-w-3xl leading-relaxed text-neutral-700">
@@ -83,16 +83,16 @@ export default function OcorrenciasPage() {
           os mesmos já divulgados pela Brigada.
         </p>
         <Ocorrencias />
-        <div className="mt-12 flex flex-wrap gap-3 border-t border-forest-950/15 pt-8">
+        <div className="mt-12 flex flex-wrap gap-3 border-t border-emerald-950/15 pt-8">
           <Link
             href={urls.atuacao()}
-            className="bg-forest-950 px-5 py-3 text-xs font-bold tracking-[0.18em] text-white uppercase transition hover:bg-forest-800"
+            className="bg-emerald-950 px-5 py-3 text-xs font-bold tracking-[0.18em] text-white uppercase transition hover:bg-emerald-800"
           >
             Conhecer nossa atuação
           </Link>
           <Link
             href={urls.gallery()}
-            className="border border-forest-950 px-5 py-3 text-xs font-bold tracking-[0.18em] text-forest-950 uppercase transition hover:bg-forest-950 hover:text-white"
+            className="border border-emerald-950 px-5 py-3 text-xs font-bold tracking-[0.18em] text-emerald-950 uppercase transition hover:bg-emerald-950 hover:text-white"
           >
             Ver todos os trabalhos
           </Link>
