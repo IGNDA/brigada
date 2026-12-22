@@ -47,9 +47,9 @@ export default function Home() {
               Ordem do dia · Proteção ambiental voluntária
             </p>
             <h1 className="mt-3 text-4xl font-black leading-tight sm:text-5xl">
-              {BRIGADE_CONFIG.name}
+              1ª Brigada de Operações Florestais RJ (Brigada Ivan Moraes)
             </h1>
-            <p className="mt-3 text-xl font-black leading-snug text-white sm:text-2xl">1ª Brigada de Operações Florestais RJ (Brigada Ivan Moraes)</p><p className="mt-2 text-lg font-bold uppercase tracking-widest text-[#e7c65a]">
+            <p className="mt-2 text-lg font-bold uppercase tracking-widest text-[#e7c65a]">
               Prevenir · Combater · Salvar
             </p>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-emerald-50">
