@@ -7,16 +7,15 @@ module.exports = {
   exclude: ["/admin", "/admin/", "/admin/**", "/server-sitemap.xml"],
   robotsTxtOptions: {
     policies: [
-      { userAgent: "*", allow: "/" },
-      { userAgent: "*", disallow: "/admin/" },
+      { userAgent: "*", allow: "/", disallow: "/admin/" },
     ],
-    additionalSitemaps: ["https://brigadaignda.org.br/sitemap.xml"],
   },
   transform: async (config, path) => {
     const priorityMap = {
       "/": 1.0,
       "/quem-somos": 0.8,
       "/atuacao": 0.8,
+      "/ocorrencias": 0.9,
       "/cadastro-e-certificados": 0.8,
       "/nossos-trabalhos": 0.9,
     };
@@ -24,6 +23,7 @@ module.exports = {
       "/": "weekly",
       "/quem-somos": "monthly",
       "/atuacao": "monthly",
+      "/ocorrencias": "weekly",
       "/nossos-trabalhos": "daily",
     };
     return {
