@@ -24,14 +24,14 @@ export default function Footer() {
             {BRIGADE_CONFIG.name}
           </p>
           <p className="mt-1 text-sm font-bold uppercase tracking-[0.2em] text-[#e7c65a]">
-            Prevenir · Combater · Salvar
+            1ª Brigada de Operações Florestais RJ — Brigada Ivan Moraes
           </p>
           <p className="mt-3 text-sm leading-relaxed">
             {BRIGADE_CONFIG.instituteName} (IGNDA) — CNPJ 54.406.656/0001-38
           </p>
           <p className="mt-2 text-sm">
             Organização voluntária da sociedade civil, sem vínculo
-            governamental.
+            governamental. Prevenir · Combater · Salvar. Protegendo o hoje para garantir o amanhã.
           </p>
         </div>
         <div>
@@ -46,16 +46,16 @@ export default function Footer() {
               {BRIGADE_CONFIG.email}
             </a>
             <br />
-            <a className="underline" href={BRIGADE_CONFIG.whatsappUrl}>
+            <a className="underline" href="tel:+5521966956140">
               {BRIGADE_CONFIG.phoneDisplay}
             </a>
           </p>
         </div>
         <div>
           <h3 className="font-black uppercase tracking-widest text-[#e7c65a]">
-            Educação infantil
+            Entretenimento
           </h3>
-          <ul className="mt-3 space-y-2 text-sm">
+          <nav aria-label="Entretenimento"><ul className="mt-3 space-y-2 text-sm">
             {entretenimento.map((l) => (
               <li key={l.label}>
                 <a
@@ -66,7 +66,7 @@ export default function Footer() {
                 </a>
               </li>
             ))}
-          </ul>
+          </ul></nav>
         </div>
         <div>
           <h3 className="font-black uppercase tracking-widest text-[#e7c65a]">
@@ -99,7 +99,7 @@ export default function Footer() {
       <div className="border-t border-white/15">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-4 text-xs uppercase tracking-widest sm:px-6">
           <span>
-            © {ano} {BRIGADE_CONFIG.name} — 28 brigadistas voluntários
+            © {ano} {BRIGADE_CONFIG.name} 
           </span>
           <span className="rank-stripes" aria-hidden="true">
             <i />
