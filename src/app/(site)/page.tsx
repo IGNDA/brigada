@@ -60,8 +60,8 @@ export default function Home() {
           />
           <p className="max-w-xl text-xs font-semibold leading-relaxed text-slate-700">
             FAO e ONU: certificados pessoais de Leandro, presidente — não é
-            certificação institucional da Brigada. Salas Verdes: projeto nº
-            733 enviado — ainda sem aprovação.
+            certificação institucional da Brigada. Salas Verdes: projeto nº 733
+            enviado — ainda sem aprovação.
           </p>
         </div>
       </section>
