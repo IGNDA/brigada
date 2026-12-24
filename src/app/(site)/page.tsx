@@ -183,23 +183,23 @@ export default function Home() {
               <article className="border-l-8 border-[#c9a227] bg-white p-5 text-[#17251c]">
                 <h3 className="font-black text-[#0b3d24]">
                   Leandro — Presidente e Comando da Brigada
-          </h3>
-          <ul
-            aria-label="Selos de certificados pessoais de Leandro"
-            className="mt-3 flex flex-wrap gap-2 text-[#14532d]"
-          >
-            <li className="rounded-full border px-3 py-1 text-xs font-black">
-              ✓ Selo FAO — certificado pessoal
-            </li>
-            <li className="rounded-full border px-3 py-1 text-xs font-black">
-              ✓ Selo ONU — certificado pessoal
-            </li>
-          </ul>
+                </h3>
+                <ul
+                  aria-label="Selos de certificados pessoais de Leandro"
+                  className="mt-3 flex flex-wrap gap-2 text-[#14532d]"
+                >
+                  <li className="rounded-full border px-3 py-1 text-xs font-black">
+                    ✓ Selo FAO — certificado pessoal
+                  </li>
+                  <li className="rounded-full border px-3 py-1 text-xs font-black">
+                    ✓ Selo ONU — certificado pessoal
+                  </li>
+                </ul>
                 <p className="mt-2 text-sm leading-relaxed">
                   Certificados pessoais junto à FAO e à ONU, exibidos nos selos
-            acima. Trata-se de qualificação pessoal do presidente, não de
-            certificação institucional nem de vínculo da Brigada com a FAO ou com
-            a ONU.
+                  acima. Trata-se de qualificação pessoal do presidente, não de
+                  certificação institucional nem de vínculo da Brigada com a FAO
+                  ou com a ONU.
                 </p>
               </article>
               <article className="border-l-8 border-[#14532d] bg-white p-5 text-[#17251c]">
@@ -232,9 +232,9 @@ export default function Home() {
             Projeto nº 733 enviado — Sala Verde Brigada Mirim Florestal
           </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-700">
-            Projeto enviado ao programa Salas Verdes para a Sala Verde
-            Brigada Mirim Florestal. O envio do projeto não significa aprovação
-            ou certificação institucional.
+            Projeto enviado ao programa Salas Verdes para a Sala Verde Brigada
+            Mirim Florestal. O envio do projeto não significa aprovação ou
+            certificação institucional.
           </p>
           <strong className="mt-4 inline-block rounded-full border px-3 py-1">
             ✓ Salas Verdes · Projeto 733 · Enviado
