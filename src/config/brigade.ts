@@ -8,7 +8,7 @@ export const BRIGADE_CONFIG = {
   slogan: "Protegendo o hoje para garantir o amanhã.",
   teamSize: 28,
   address:
-    "Av. de Santa Cruz, 11993, Senador Vasconcelos, Rio de Janeiro - RJ, CEP 23012-135",
+    "Rua General Freitas Duarte, 55, Moriçaba, Senador Vasconcelos, Rio de Janeiro - RJ, CEP 23013-030",
   email: "contato@brigadaignda.org.br",
   phoneDisplay: "(21) 96695-6140",
   whatsappUrl: "https://wa.me/5521966956140",
