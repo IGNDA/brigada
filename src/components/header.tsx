@@ -12,9 +12,7 @@ export default function Header() {
           <span className="hidden sm:inline">
             Organização voluntária — sem vínculo governamental
           </span>
-          <span className="hidden md:inline">
-            Certificação do presidente
-          </span>
+          <span className="hidden md:inline">Certificação do presidente</span>
           <span className="rank-stripes" aria-hidden="true">
             <i />
             <i />

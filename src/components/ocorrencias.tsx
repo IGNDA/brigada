@@ -9,12 +9,7 @@ import {
   type GalleryItem,
 } from "@/lib/gallery";
 
-type Filter =
-  | "all"
-  | "incendios"
-  | "resgates"
-  | "peconhentos"
-  | "apoio";
+type Filter = "all" | "incendios" | "resgates" | "peconhentos" | "apoio";
 
 const FILTERS: { key: Filter; label: string }[] = [
   { key: "all", label: "Todas as ocorrências" },
