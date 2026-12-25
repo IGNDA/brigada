@@ -8,7 +8,8 @@ const description =
   "Ocorrências realizadas pela Brigada Ivan Moraes – Instituto Guarda Nacional de Defesa Ambiental: registros públicos de combate a incêndios florestais e resgate de fauna silvestre, com fotos já publicadas pela Brigada.";
 
 export const metadata: Metadata = {
-  title: "Ocorrências realizadas — incêndios florestais e resgate de fauna",
+  title:
+    "Ocorrências realizadas — incêndios, fauna, peçonhentos e apoio",
   description,
   alternates: { canonical: "/ocorrencias/" },
   robots: { index: true, follow: true },
@@ -38,6 +39,16 @@ const frentes = [
     texto:
       "Resgate e apoio ao manejo de animais silvestres em risco, em áreas urbanas e naturais, com encaminhamento responsável.",
   },
+  {
+    titulo: "Resgate de animais peçonhentos",
+    texto:
+      "Resgate de animais peçonhentos com manejo seguro e encaminhamento, conforme os álbuns já publicados pela Brigada.",
+  },
+  {
+    titulo: "Apoio a unidades",
+    texto:
+      "Apoio a unidades em ações de campo, conforme os álbuns já publicados pela Brigada, sem datas ou números inventados.",
+  },
 ];
 
 export default function OcorrenciasPage() {
@@ -52,7 +63,8 @@ export default function OcorrenciasPage() {
             Ocorrências realizadas
           </h1>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-emerald-50">
-            Combate a incêndios florestais e resgate de fauna silvestre pela{" "}
+            Combate a incêndios, resgate de fauna, resgate de animais
+            peçonhentos e apoio a unidades pela{" "}
             {BRIGADE_CONFIG.fullName}. Esta página reúne somente registros e
             fotos já publicados pela Brigada em seus trabalhos.
           </p>
@@ -82,8 +94,10 @@ export default function OcorrenciasPage() {
           Registros publicados
         </h2>
         <p className="mt-4 mb-10 max-w-3xl leading-relaxed text-neutral-700">
-          Selecione uma frente de atuação para consultar os álbuns públicos de
-          incêndios e de resgates. Títulos, datas, descrições e fotografias são
+          Selecione uma categoria para consultar os álbuns públicos
+            existentes: combate a incêndios, resgate de fauna, resgate de
+            animais peçonhentos e apoio a unidades.
+            Títulos, datas, descrições e fotografias são
           os mesmos já divulgados pela Brigada.
         </p>
         <Ocorrencias />
