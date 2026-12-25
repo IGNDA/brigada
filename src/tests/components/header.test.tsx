@@ -23,7 +23,17 @@ describe("Header", () => {
 
   it("renderiza a imagem do logo com alt", () => {
     render(<Header />);
-    const img = screen.getByRole("img");
-    expect(img).toHaveAttribute("alt", "Logotipo da Brigada Ivan Moraes");
+    const img = screen.getByRole("img", {
+      name: "Logotipo da Brigada Ivan Moraes",
+    });
+    expect(img).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "FAO" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "ONU" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("img", { name: "Salas Verdes" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText("Certificação do presidente"),
+    ).toBeInTheDocument();
   });
 });
