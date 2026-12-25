@@ -26,7 +26,9 @@ describe("Footer", () => {
       screen.getByText(/Rua General Freitas Duarte, 55, Moriçaba,/)
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/Senador Vasconcelos, Rio de Janeiro - RJ, CEP 23013-030/)
+      screen.getByText(
+        /Senador Vasconcelos, Rio de Janeiro - RJ, CEP 23013-030/
+      )
     ).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: "contato@brigadaignda.org.br" })
