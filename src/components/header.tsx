@@ -20,8 +20,8 @@ export default function Header() {
         </div>
       </div>
       <div className="border-b-4 border-[#c9a227] bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-          <Link href={urls.home()} className="flex min-w-0 items-center gap-3">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
+          <Link href={urls.home()} className="flex shrink-0 items-center gap-3">
             <Image
               src={asset("/assets/global/logo.svg")}
               alt={`Logotipo da ${BRIGADE_CONFIG.name}`}
@@ -42,7 +42,7 @@ export default function Header() {
               </span>
             </span>
           </Link>
-          <figure className="hidden shrink-0 flex-col items-center gap-1 md:flex">
+          <figure className="order-3 hidden w-full shrink-0 flex-col items-center gap-1 md:flex xl:order-none xl:w-auto">
             <div className="flex items-center gap-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
