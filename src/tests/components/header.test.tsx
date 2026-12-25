@@ -27,11 +27,11 @@ describe("Header", () => {
       name: "Logotipo da Brigada Ivan Moraes",
     });
     expect(img).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: "FAO" })).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: "ONU" })).toBeInTheDocument();
+    expect(screen.queryByRole("img", { name: "FAO" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("img", { name: "ONU" })).not.toBeInTheDocument();
     expect(
-      screen.getByRole("img", { name: "Salas Verdes" })
-    ).toBeInTheDocument();
+      screen.queryByRole("img", { name: "Salas Verdes" })
+    ).not.toBeInTheDocument();
     expect(screen.getByText("Certificação do presidente")).toBeInTheDocument();
   });
 });
