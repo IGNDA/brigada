@@ -12,7 +12,6 @@ export default function Header() {
           <span className="hidden sm:inline">
             Organização voluntária — sem vínculo governamental
           </span>
-          <span className="hidden md:inline">Certificação do presidente</span>
           <span className="rank-stripes" aria-hidden="true">
             <i />
             <i />
@@ -43,6 +42,34 @@ export default function Header() {
               </span>
             </span>
           </Link>
+          <figure className="hidden shrink-0 flex-col items-center gap-1 md:flex">
+            <div className="flex items-center gap-2">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/FAO_logo.svg/512px-FAO_logo.svg.png"
+                alt="FAO"
+                className="h-10 w-10 object-contain"
+                loading="lazy"
+              />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/512px-Flag_of_the_United_Nations.svg.png"
+                alt="ONU"
+                className="h-10 w-14 object-contain"
+                loading="lazy"
+              />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://www.gov.br/mma/pt-br/assuntos/educacao-ambiental/salas-verdes/@@images/image"
+                alt="Salas Verdes"
+                className="h-10 w-14 object-contain"
+                loading="lazy"
+              />
+            </div>
+            <figcaption className="text-[10px] font-bold uppercase tracking-widest text-[#14532d]">
+              Certificação do presidente
+            </figcaption>
+          </figure>
           <SiteNav />
         </div>
       </div>
