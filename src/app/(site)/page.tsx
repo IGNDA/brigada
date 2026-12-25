@@ -79,14 +79,13 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <Image
+          <div className="flex items-center justify-center gap-3 sm:gap-4"><Image
             src={asset("/assets/global/logo.svg")}
             alt="Logotipo oficial da Brigada Ivan Moraes"
             width={240}
             height={240}
-            className="mx-auto h-44 w-44 object-contain sm:h-56 sm:w-56"
-            priority
-          />
+            className="h-36 w-36 shrink-0 object-contain sm:h-56 sm:w-56"
+            priority /><div className="flex shrink-0 flex-col items-center gap-2 sm:gap-3"><span className="flex h-12 w-16 items-center justify-center rounded bg-white p-1 sm:h-14 sm:w-20"><Image src="https://upload.wikimedia.org/wikipedia/commons/d/db/FAO_logo.svg" alt="FAO" width={80} height={56} className="max-h-full w-auto object-contain" /></span><span className="flex h-12 w-16 items-center justify-center rounded bg-white p-1 sm:h-14 sm:w-20"><Image src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Flag_of_the_United_Nations.svg" alt="ONU" width={80} height={56} className="max-h-full w-auto object-contain" /></span><span className="flex h-12 w-16 items-center justify-center rounded bg-white p-1 sm:h-14 sm:w-20"><Image src="https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/salas-verdes/@@govbr.institucional.banner/e4b90445-43bd-444f-bf2c-448c168d7f6e/@@images/32c68318-da20-4f5f-abf6-3db57d3a40c8.png" alt="Salas Verdes" width={80} height={56} className="max-h-full w-auto object-contain" /></span></div></div>
         </div>
         <div className="border-t border-[#c9a227]/50 bg-[#0b3d24]">
           <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-4 py-5 text-center sm:px-6 lg:grid-cols-4">
