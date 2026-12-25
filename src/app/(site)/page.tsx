@@ -35,36 +35,6 @@ const frentes = [
 export default function Home() {
   return (
     <>
-      <section className="border-b border-emerald-900/15 bg-white">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-3 sm:px-6">
-          <Image
-            src="https://upload.wikimedia.org/wikipedia/commons/d/db/FAO_logo.svg"
-            alt="Logo da FAO"
-            width={56}
-            height={56}
-            className="h-14 w-14 object-contain"
-          />
-          <Image
-            src="https://upload.wikimedia.org/wikipedia/commons/e/ee/UN_emblem_blue.svg"
-            alt="Emblema da ONU"
-            width={64}
-            height={56}
-            className="h-14 w-16 object-contain"
-          />
-          <Image
-            src="https://th.bing.com/th/id/OIP.BcI6CiTXxi45QfcmZc-FcAHaHa?w=474&h=512&c=7&r=0&o=7&pid=1.7&rm=3"
-            alt="Logo do Projeto Sala Verde"
-            width={474}
-            height={512}
-            className="h-14 w-32 object-cover"
-          />
-          <p className="max-w-xl text-xs font-semibold leading-relaxed text-slate-700">
-            FAO e ONU: certificados pessoais de Leandro, presidente — não é
-            certificação institucional da Brigada. Salas Verdes: projeto nº 733
-            enviado — ainda sem aprovação.
-          </p>
-        </div>
-      </section>
       <section
         className="bg-[#062e1b] bg-cover bg-center text-white"
         style={{
