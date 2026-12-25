@@ -10,7 +10,10 @@ export default function Header() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] sm:px-6">
           <span>Prevenir · Combater · Salvar</span>
           <span className="hidden sm:inline">
-            Organização voluntária — sem vínculo governamental</span><span className="hidden md:inline">Certificação do presidente
+            Organização voluntária — sem vínculo governamental
+          </span>
+          <span className="hidden md:inline">
+            Certificação do presidente
           </span>
           <span className="rank-stripes" aria-hidden="true">
             <i />
