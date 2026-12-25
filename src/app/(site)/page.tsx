@@ -180,23 +180,22 @@ export default function Home() {
               Comando e efetivo
             </h2>
             <div className="mt-6 space-y-4">
-              <article className="border-l-8 border-[#c9a227] bg-white p-5 text-[#17251c]">
+              <article className="border-2 border-l-[12px] border-[#c9a227] bg-[#fffdf3] p-7 text-[#17251c] shadow-lg ring-4 ring-[#c9a227]/30">
                 <h3 className="font-black text-[#0b3d24]">
-                  Leandro — Presidente e Comando da Brigada
+                  <span className="mb-2 block text-xs font-black uppercase tracking-[0.25em] text-[#8a6d00]">★ Presidente da Brigada</span><span className="block text-2xl font-black uppercase leading-tight">Leandro — Presidente e Comando da Brigada</span>
                 </h3>
                 <ul
                   aria-label="Selos de certificados pessoais de Leandro"
-                  className="mt-3 flex flex-wrap gap-2 text-[#14532d]"
+                  className="mt-5 grid gap-3 sm:grid-cols-2"
                 >
-                  <li className="rounded-full border px-3 py-1 text-xs font-black">
-                    ✓ Selo FAO — certificado pessoal
+                  <li className="rounded-lg border-2 border-[#c9a227] bg-[#fbf0c3] px-4 py-3 text-center shadow-sm">
+                    <span className="block text-base font-black uppercase tracking-wide text-[#062e1b]">🏅 Selo FAO — certificado pessoal</span><span className="mt-1 block text-xs font-bold text-[#6b5700]">de Leandro, presidente da Brigada</span>
                   </li>
-                  <li className="rounded-full border px-3 py-1 text-xs font-black">
-                    ✓ Selo ONU — certificado pessoal
+                  <li className="rounded-lg border-2 border-[#c9a227] bg-[#fbf0c3] px-4 py-3 text-center shadow-sm">
+                    <span className="block text-base font-black uppercase tracking-wide text-[#062e1b]">🏅 Selo ONU — certificado pessoal</span><span className="mt-1 block text-xs font-bold text-[#6b5700]">de Leandro, presidente da Brigada</span>
                   </li>
                 </ul>
-                <p className="mt-2 text-sm leading-relaxed">
-                  Certificados pessoais junto à FAO e à ONU, exibidos nos selos
+                <p className="mt-4 border-t border-[#e7d98a] pt-3 text-xs italic leading-relaxed text-slate-500">Certificados pessoais junto à FAO e à ONU, exibidos nos selos
                   acima. Trata-se de qualificação pessoal do presidente, não de
                   certificação institucional nem de vínculo da Brigada com a FAO
                   ou com a ONU.
