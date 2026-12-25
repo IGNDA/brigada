@@ -30,10 +30,8 @@ describe("Header", () => {
     expect(screen.getByRole("img", { name: "FAO" })).toBeInTheDocument();
     expect(screen.getByRole("img", { name: "ONU" })).toBeInTheDocument();
     expect(
-      screen.getByRole("img", { name: "Salas Verdes" }),
+      screen.getByRole("img", { name: "Salas Verdes" })
     ).toBeInTheDocument();
-    expect(
-      screen.getByText("Certificação do presidente"),
-    ).toBeInTheDocument();
+    expect(screen.getByText("Certificação do presidente")).toBeInTheDocument();
   });
 });
