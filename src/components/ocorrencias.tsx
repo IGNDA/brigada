@@ -9,13 +9,46 @@ import {
   type GalleryItem,
 } from "@/lib/gallery";
 
-type Filter = "all" | "incendios" | "resgates";
+type Filter =
+  | "all"
+  | "incendios"
+  | "resgates"
+  | "peconhentos"
+  | "apoio";
 
 const FILTERS: { key: Filter; label: string }[] = [
   { key: "all", label: "Todas as ocorrências" },
   { key: "incendios", label: "Combate a incêndios" },
   { key: "resgates", label: "Resgate de fauna" },
+  { key: "peconhentos", label: "Resgate de animais peçonhentos" },
+  { key: "apoio", label: "Apoio a unidades" },
 ];
+
+const PECONHENTOS =
+  /peçonhent|cobra|serpente|jiboia|jararaca|coral|escorpi|aranha/i;
+const APOIO = /apoio|unidade|batalh|quartel|defesa civil|bombeiros/i;
+
+function itemText(item: GalleryItem) {
+  return `${item.title} ${item.description ?? ""}`;
+}
+
+function matchesFilter(item: GalleryItem, filter: Filter) {
+  if (filter === "all") {
+    return (
+      item.category === "incendios" ||
+      item.category === "resgates" ||
+      APOIO.test(itemText(item))
+    );
+  }
+  if (filter === "peconhentos") {
+    return item.category === "resgates" && PECONHENTOS.test(itemText(item));
+  }
+  if (filter === "apoio") return APOIO.test(itemText(item));
+  if (filter === "resgates") {
+    return item.category === "resgates" && !PECONHENTOS.test(itemText(item));
+  }
+  return item.category === filter;
+}
 
 function formatDate(value?: string) {
   if (!value) return "";
@@ -35,12 +68,7 @@ export default function Ocorrencias() {
     fetchGallery()
       .then((manifest) => {
         if (!active) return;
-        setItems(
-          (manifest.items ?? []).filter(
-            (item) =>
-              item.category === "incendios" || item.category === "resgates"
-          )
-        );
+        setItems(manifest.items ?? []);
       })
       .catch(() => {
         if (active) setItems([]);
@@ -54,10 +82,7 @@ export default function Ocorrencias() {
   }, []);
 
   const albums = useMemo(() => {
-    const visible =
-      filter === "all"
-        ? items
-        : items.filter((item) => item.category === filter);
+    const visible = items.filter((item) => matchesFilter(item, filter));
     const grouped = new Map<string, GalleryItem[]>();
     for (const item of visible) {
       const key = `${item.category}::${item.title}`;
