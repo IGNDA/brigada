@@ -202,7 +202,7 @@ export default function AdminApp({
 
   async function handleDeleteItem(id: string) {
     if (!token) return;
-    if (!window.confirm("Excluir esta foto?")) return;
+    if (sessionStorage.getItem("confirmar-foto") !== id) { sessionStorage.setItem("confirmar-foto", id); return; } sessionStorage.removeItem("confirmar-foto");
     try {
       await deleteItem(token, id);
       await load();
