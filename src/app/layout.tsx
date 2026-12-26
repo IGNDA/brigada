@@ -13,7 +13,7 @@ const geistSans = Geist({
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
-const OG_IMAGE = `${SITE_URL}/assets/images/compartilhar-og.jpg`;
+const OG_IMAGE = `${SITE_URL}/assets/images/1000484688_2_3wpe.jpg`;
 
 export const metadata: Metadata = {
   title: {
@@ -93,7 +93,7 @@ export default function RootLayout({
         <link
           rel="preload"
           as="image"
-          href={`${SITE_URL}/assets/images/hero.jpg`}
+          href={`${SITE_URL}/assets/images/1000484688_2_3wpe.jpg`}
         />
       </head>
       <body className="flex min-h-screen flex-col antialiased">
