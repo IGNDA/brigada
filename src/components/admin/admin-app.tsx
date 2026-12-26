@@ -202,9 +202,9 @@ export default function AdminApp({
 
   async function handleDeleteItem(id: string) {
     if (!token) return;
-    if (sessionStorage.getItem("confirmar-foto") !== id) {      
-        sessionStorage.setItem("confirmar-foto", id);     
-      return;   
+    if (sessionStorage.getItem("confirmar-foto") !== id) {
+      sessionStorage.setItem("confirmar-foto", id);
+      return;
     }
     sessionStorage.removeItem("confirmar-foto");
     try {
