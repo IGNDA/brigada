@@ -9,7 +9,7 @@ const TITULO =
 const DESCRICAO =
   "Consulta pública aos brigadistas cadastrados da 1ª Brigada de Operações Florestais RJ — Brigada Ivan Moraes, IGNDA: nome, matrícula, graduação e tipo sanguíneo.";
 const PAGE_URL = `${SITE_URL}/cadastro-e-certificados/`;
-const OG_IMAGE = `${SITE_URL}/assets/images/compartilhar-og.jpg`;
+const OG_IMAGE = `${SITE_URL}/assets/images/1000484688_2_3wpe.jpg`;
 
 export const metadata: Metadata = {
   title: TITULO,
