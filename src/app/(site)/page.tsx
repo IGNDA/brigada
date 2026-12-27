@@ -110,12 +110,7 @@ export default function Home() {
               <span className="flex h-12 w-16 items-center justify-center rounded bg-white p-1 sm:h-14 sm:w-20">
                 <Image
                   src="https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/salas-verdes/@@govbr.institucional.banner/e4b90445-43bd-444f-bf2c-448c168d7f6e/@@images/32c68318-da20-4f5f-abf6-3db57d3a40c8.png"
-                  alt="Salas Verdes"
-                  width={80}
-                  height={56}
-                  className="max-h-full w-auto object-contain"
-                />
-              </span>
+                  alt="Salas Verdes" width={80} height={56} className="max-h-full w-auto object-contain" /> </span> <a href="https://sissgeo.fiocruz.br/" target="_blank" rel="noreferrer" title="SISS-Geo Fiocruz — registro institucional" className="flex h-12 w-16 flex-col items-center justify-center overflow-hidden rounded bg-white p-1 text-center shadow-lg ring-1 ring-white/40 sm:h-14 sm:w-20"><span className="text-sm font-black leading-none text-emerald-800">SISS-Geo</span><span className="mt-1 text-[10px] font-bold uppercase tracking-widest text-emerald-700">Fiocruz</span></a> <p className="w-16 text-center text-[10px] font-semibold leading-tight text-white/90 sm:w-20">Registro institucional no SISS-Geo Fiocruz</p>
             </div>
           </div>
         </div>
