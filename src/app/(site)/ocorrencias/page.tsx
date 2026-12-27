@@ -123,7 +123,7 @@ export default function OcorrenciasPage() {
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
-                  "assets/images/siss-geo/browser-download-20261227T223610.614051288Z-0-84138_000.jpeg",
+                  "assets/images/siss-geo/browser-download-20261227T223610.614051288Z-0-84138_000.jpeg"
                 )}
                 alt="Foto do registro 84138 no SISS-Geo"
                 width={640}
@@ -141,7 +141,7 @@ export default function OcorrenciasPage() {
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
-                  "assets/images/siss-geo/browser-download-20261227T223639.879011878Z-1-82652_000.jpeg",
+                  "assets/images/siss-geo/browser-download-20261227T223639.879011878Z-1-82652_000.jpeg"
                 )}
                 alt="Foto do registro 82652 no SISS-Geo"
                 width={640}
@@ -159,7 +159,7 @@ export default function OcorrenciasPage() {
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
-                  "assets/images/siss-geo/browser-download-20261227T223821.224208726Z-2-75437_000.jpeg",
+                  "assets/images/siss-geo/browser-download-20261227T223821.224208726Z-2-75437_000.jpeg"
                 )}
                 alt="Foto do registro 75437 no SISS-Geo"
                 width={640}
@@ -175,7 +175,7 @@ export default function OcorrenciasPage() {
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
-                  "assets/images/siss-geo/browser-download-20261227T223945.882860460Z-3-74700_000.jpeg",
+                  "assets/images/siss-geo/browser-download-20261227T223945.882860460Z-3-74700_000.jpeg"
                 )}
                 alt="Foto do registro 74700 no SISS-Geo"
                 width={640}
@@ -193,7 +193,7 @@ export default function OcorrenciasPage() {
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
-                  "assets/images/siss-geo/browser-download-20261227T224021.282576811Z-4-73881_000.jpeg",
+                  "assets/images/siss-geo/browser-download-20261227T224021.282576811Z-4-73881_000.jpeg"
                 )}
                 alt="Foto do registro 73881 no SISS-Geo"
                 width={640}
@@ -211,7 +211,7 @@ export default function OcorrenciasPage() {
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
-                  "assets/images/siss-geo/browser-download-20261227T224052.372458580Z-5-50348_000.jpeg",
+                  "assets/images/siss-geo/browser-download-20261227T224052.372458580Z-5-50348_000.jpeg"
                 )}
                 alt="Foto do registro 50348 no SISS-Geo"
                 width={640}
