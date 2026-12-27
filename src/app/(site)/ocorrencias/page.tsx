@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Ocorrencias from "@/components/ocorrencias";
 import { BRIGADE_CONFIG } from "@/config/brigade";
-import { urls } from "@/lib/urls";
+import Image from "next/image";
+import { asset, urls } from "@/lib/urls";
 
 const description =
   "Ocorrências realizadas pela Brigada Ivan Moraes – Instituto Guarda Nacional de Defesa Ambiental: registros públicos de combate a incêndios florestais e resgate de fauna silvestre, com fotos já publicadas pela Brigada.";
@@ -120,8 +121,7 @@ export default function OcorrenciasPage() {
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {" "}
             <li className="border border-emerald-950/15 bg-white p-4">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Registro 84138
+              <Image src={asset("assets/images/siss-geo/browser-download-20261227T223610.614051288Z-0-84138_000.jpeg")} alt="Foto do registro 84138 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" /> <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 84138
               </p>
               <p className="mt-2 font-bold text-emerald-950">
                 Ave de rapina — morto
@@ -129,8 +129,7 @@ export default function OcorrenciasPage() {
               <p className="mt-1 text-emerald-950/75">08/09/2026 · Rio</p>
             </li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Registro 82652
+              <Image src={asset("assets/images/siss-geo/browser-download-20261227T223639.879011878Z-1-82652_000.jpeg")} alt="Foto do registro 82652 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" /> <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 82652
               </p>
               <p className="mt-2 font-bold text-emerald-950">Macaco — morto</p>
               <p className="mt-1 text-emerald-950/75">
@@ -138,15 +137,13 @@ export default function OcorrenciasPage() {
               </p>
             </li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Registro 75437
+              <Image src={asset("assets/images/siss-geo/browser-download-20261227T223821.224208726Z-2-75437_000.jpeg")} alt="Foto do registro 75437 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" /> <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 75437
               </p>
               <p className="mt-2 font-bold text-emerald-950">Cobra — morta</p>
               <p className="mt-1 text-emerald-950/75">29/03/2026 · Rio</p>
             </li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Registro 74700
+              <Image src={asset("assets/images/siss-geo/browser-download-20261227T223945.882860460Z-3-74700_000.jpeg")} alt="Foto do registro 74700 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" /> <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 74700
               </p>
               <p className="mt-2 font-bold text-emerald-950">Mico — morto</p>
               <p className="mt-1 text-emerald-950/75">
@@ -154,8 +151,7 @@ export default function OcorrenciasPage() {
               </p>
             </li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Registro 73881
+              <Image src={asset("assets/images/siss-geo/browser-download-20261227T224021.282576811Z-4-73881_000.jpeg")} alt="Foto do registro 73881 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" /> <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 73881
               </p>
               <p className="mt-2 font-bold text-emerald-950">Mico — vivo</p>
               <p className="mt-1 text-emerald-950/75">
@@ -163,8 +159,7 @@ export default function OcorrenciasPage() {
               </p>
             </li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Registro 50348
+              <Image src={asset("assets/images/siss-geo/browser-download-20261227T224052.372458580Z-5-50348_000.jpeg")} alt="Foto do registro 50348 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" /> <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 50348
               </p>
               <p className="mt-2 font-bold text-emerald-950">Sagui — vivo</p>
               <p className="mt-1 text-emerald-950/75">
