@@ -84,8 +84,39 @@ export default function OcorrenciasPage() {
           </div>
         </div>
       </section>
-
-      <section className="mx-auto max-w-6xl px-5 pt-14 sm:pt-16"><div className="border border-emerald-950/15 border-t-4 border-t-emerald-700 bg-emerald-50 p-6 sm:p-8"><p className="text-sm font-bold uppercase tracking-[0.18em] text-emerald-700">Saúde silvestre · SISS-Geo Fiocruz</p><h2 className="mt-3 text-3xl font-black uppercase leading-tight text-emerald-950 sm:text-4xl">Animal silvestre doente ou morto? Registre no SISS-Geo</h2><p className="mt-4 max-w-3xl text-lg leading-relaxed text-emerald-950/75">O SISS-Geo — Sistema de Informação em Saúde Silvestre, da Fiocruz — é uma plataforma gratuita de monitoramento da saúde da fauna silvestre, com participação da sociedade (ciência cidadã). Qualquer pessoa pode registrar, pelo celular ou pelo computador, um animal silvestre doente ou morto, contribuindo para a vigilância e a prevenção de doenças.</p><p className="mt-4 max-w-3xl text-lg leading-relaxed text-emerald-950/75">A Brigada Ivan Moraes — Instituto Guarda Nacional de Defesa Ambiental possui registro institucional no SISS-Geo e orienta que esses avistamentos sejam registrados na plataforma. Mantenha distância e não manuseie o animal.</p><a href="https://sissgeo.fiocruz.br/" target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center justify-center rounded-full bg-emerald-700 px-6 py-3 font-bold text-white transition hover:bg-emerald-800">Registrar no SISS-Geo Fiocruz</a></div></section> <section className="mx-auto max-w-6xl px-5 py-14 sm:py-16">
+      <section className="mx-auto max-w-6xl px-5 pt-14 sm:pt-16">
+        <div className="border border-emerald-950/15 border-t-4 border-t-emerald-700 bg-emerald-50 p-6 sm:p-8">
+          <p className="text-sm font-bold uppercase tracking-[0.18em] text-emerald-700">
+            Saúde silvestre · SISS-Geo Fiocruz
+          </p>
+          <h2 className="mt-3 text-3xl font-black uppercase leading-tight text-emerald-950 sm:text-4xl">
+            Animal silvestre doente ou morto? Registre no SISS-Geo
+          </h2>
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-emerald-950/75">
+            O SISS-Geo — Sistema de Informação em Saúde Silvestre, da Fiocruz —
+            é uma plataforma gratuita de monitoramento da saúde da fauna
+            silvestre, com participação da sociedade (ciência cidadã). Qualquer
+            pessoa pode registrar, pelo celular ou pelo computador, um animal
+            silvestre doente ou morto, contribuindo para a vigilância e a
+            prevenção de doenças.
+          </p>
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-emerald-950/75">
+            A Brigada Ivan Moraes — Instituto Guarda Nacional de Defesa
+            Ambiental possui registro institucional no SISS-Geo e orienta que
+            esses avistamentos sejam registrados na plataforma. Mantenha
+            distância e não manuseie o animal.
+          </p>
+          <a
+            href="https://sissgeo.fiocruz.br/"
+            target="_blank"
+            rel="noreferrer"
+            className="mt-6 inline-flex items-center justify-center rounded-full bg-emerald-700 px-6 py-3 font-bold text-white transition hover:bg-emerald-800"
+          >
+            Registrar no SISS-Geo Fiocruz
+          </a>
+        </div>
+      </section>{" "}
+      <section className="mx-auto max-w-6xl px-5 py-14 sm:py-16">
         <p className="text-xs font-bold tracking-[0.28em] text-emerald-700 uppercase">
           Missões em campo
         </p>
