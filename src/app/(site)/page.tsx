@@ -131,7 +131,18 @@ export default function Home() {
                 </span>
               </a>{" "}
               <p className="w-16 text-center text-[10px] font-semibold leading-tight text-white/90 sm:w-20">
-                Registro institucional no SISS-Geo Fiocruz </p> <span title="Reconhecimento IBAMA/RJ 2026" className="flex h-12 w-16 flex-col items-center justify-center rounded bg-white px-1 text-center shadow-sm ring-1 ring-emerald-900/10 sm:h-14 sm:w-20"><span className="text-[8px] font-bold uppercase leading-tight tracking-wide text-emerald-900/70">Reconhecimento</span><span className="text-sm font-black leading-tight text-emerald-800">IBAMA/RJ</span><span className="text-[10px] font-bold leading-tight text-emerald-900/70">2026</span></span>
+                Registro institucional no SISS-Geo Fiocruz
+              </p>
+              <span
+                title="Reconhecimento IBAMA/RJ 2026"
+                className="flex h-12 w-16 flex-col items-center justify-center rounded bg-white px-1 text-center shadow-sm ring-1 ring-emerald-900/10 sm:h-14 sm:w-20"
+              >
+                <span className="text-[8px] font-bold uppercase leading-tight tracking-wide text-emerald-900/70">
+                  Reconhecimento
+                </span>
+                <span className="text-sm font-black leading-tight text-emerald-800">IBAMA/RJ</span>
+                <span className="text-[10px] font-bold leading-tight text-emerald-900/70">2026</span>
+              </span>
             </div>
           </div>
         </div>
