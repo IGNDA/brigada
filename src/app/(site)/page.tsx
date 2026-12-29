@@ -79,7 +79,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="flex items-center justify-center gap-3 sm:gap-4">
+          <div className="order-first flex w-full max-w-full items-center justify-between gap-3 sm:gap-4 lg:order-none lg:w-auto lg:justify-center">
             <Image
               src={asset("/assets/global/logo.svg")}
               alt="Logotipo oficial da Brigada Ivan Moraes"
