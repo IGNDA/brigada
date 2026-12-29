@@ -133,7 +133,22 @@ export default function Home() {
               <p className="w-16 text-center text-[10px] font-semibold leading-tight text-white/90 sm:w-20">
                 Registro institucional no SISS-Geo Fiocruz
               </p>
-              <span title="Reconhecimento IBAMA/RJ 2026" className="flex h-12 w-16 items-center justify-center overflow-hidden rounded bg-white p-1 shadow-sm ring-1 ring-emerald-900/10 sm:h-14 sm:w-20"><Image src={asset("/assets/images/logo-ibama.png")} alt="IBAMA" width={80} height={56} className="max-h-full w-auto object-contain" /></span><p className="w-16 text-center text-[10px] font-semibold leading-tight text-white/90 sm:w-20">Reconhecimento IBAMA/RJ 2026</p></div>
+              <span
+                title="Reconhecimento IBAMA/RJ 2026"
+                className="flex h-12 w-16 items-center justify-center overflow-hidden rounded bg-white p-1 shadow-sm ring-1 ring-emerald-900/10 sm:h-14 sm:w-20"
+              >
+                <Image
+                  src={asset("/assets/images/logo-ibama.png")}
+                  alt="IBAMA"
+                  width={80}
+                  height={56}
+                  className="max-h-full w-auto object-contain"
+                />
+              </span>
+              <p className="w-16 text-center text-[10px] font-semibold leading-tight text-white/90 sm:w-20">
+                Reconhecimento IBAMA/RJ 2026
+              </p>
+            </div>
           </div>
         </div>
         <div className="border-t border-[#c9a227]/50 bg-[#0b3d24]">
