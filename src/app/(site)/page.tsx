@@ -140,8 +140,12 @@ export default function Home() {
                 <span className="text-[8px] font-bold uppercase leading-tight tracking-wide text-emerald-900/70">
                   Reconhecimento
                 </span>
-                <span className="text-sm font-black leading-tight text-emerald-800">IBAMA/RJ</span>
-                <span className="text-[10px] font-bold leading-tight text-emerald-900/70">2026</span>
+                <span className="text-sm font-black leading-tight text-emerald-800">
+                  IBAMA/RJ
+                </span>
+                <span className="text-[10px] font-bold leading-tight text-emerald-900/70">
+                  2026
+                </span>
               </span>
             </div>
           </div>
