@@ -118,8 +118,25 @@ export default function OcorrenciasPage() {
           <h3 className="mt-8 text-xl font-black uppercase text-emerald-950">
             Registros da Brigada no SISS-Geo
           </h3>{" "}
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">             <li className="border border-emerald-950/15 bg-white p-4">               <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">                 Registro 94436               </p>{" "}               <p className="mt-2 font-bold text-emerald-950">                 Mico/sagui — morto               </p>               <p className="mt-1 text-emerald-950/75">Causa não identificada</p>               <p className="mt-1 text-emerald-950/75">29/12/2026 · Rio/RJ</p>             </li>{" "}
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {" "}
+            <li className="border border-emerald-950/15 bg-white p-4">
+              {" "}
+              <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
+                {" "}
+                Registro 94436{" "}
+              </p>{" "}
+              <p className="mt-2 font-bold text-emerald-950">
+                {" "}
+                Mico/sagui — morto{" "}
+              </p>{" "}
+              <p className="mt-1 text-emerald-950/75">
+                Causa não identificada
+              </p>{" "}
+              <p className="mt-1 text-emerald-950/75">
+                29/12/2026 · Rio/RJ
+              </p>{" "}
+            </li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
               <Image
                 src={asset(
