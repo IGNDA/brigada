@@ -134,9 +134,7 @@ export default function OcorrenciasPage() {
               <p className="mt-2 font-bold text-emerald-950">Mico — vivo</p>{" "}
               <p className="mt-1 text-emerald-950/75">Ferida</p>{" "}
               <p className="mt-1 text-emerald-950/75">
-                30/12/2026 · Petrópolis/RJ
-              </p>{" "}
-            </li>{" "}
+                30/12/2026 · Petrópolis/RJ</p>{" "}</li>{" "}<li className="border border-emerald-950/15 bg-white p-4"><Image src={asset("assets/images/siss-geo/registro-94792-sagui-mage.jpg")} alt="Foto do registro 94792 no SISS-Geo" width={640} height={480} className="mb-3 aspect-[4/3] w-full object-cover" />{" "}<p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">Registro 94792</p>{" "}<p className="mt-2 font-bold text-emerald-950">Sagui — vivo</p>{" "}<p className="mt-1 text-emerald-950/75">Fraco</p>{" "}<p className="mt-1 text-emerald-950/75">Magé/RJ</p>{" "}</li>{" "}
             <li className="border border-emerald-950/15 bg-white p-4">
               {" "}
               <p className="text-sm font-bold uppercase tracking-[0.14em] text-emerald-700">
